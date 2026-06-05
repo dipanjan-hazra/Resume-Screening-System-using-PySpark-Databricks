@@ -1,0 +1,1001 @@
+Candidate_ID,Role,Experience,Education,CGPA,Skills,Projects,Internships,Certification,Selected
+1,Data Analyst,2,MCA,8.47,"Python,HTML,Numpy",0,2,None,0
+2,Backend Developer,3,BCA,6.9,"Docker,SQL,REST API,Python,TensorFlow,Tableau,Git,Linux,Django",3,3,Google Cloud,1
+3,Data Engineer,0,MSc,8.77,"Numpy,Kafka,Docker,AWS,HTML,Spark",5,1,None,0
+4,Backend Developer,2,MCA,8.87,"Python,SQL,REST API",4,1,Google Cloud,1
+5,Backend Developer,0,BTech,7.28,"SQL,Pandas,TypeScript,React,C++",2,1,AWS,0
+6,Frontend Developer,1,MCA,7.72,"HTML,CSS,Tableau",6,3,Databricks,0
+7,Data Analyst,5,BSc,8.27,"SQL,Power BI,Python,Tableau,Excel",4,2,Databricks,1
+8,ML Engineer,8,MCA,7.1,"Numpy,Pandas,Python,TensorFlow,CSS,Machine Learning,TypeScript,Django",4,2,Azure,1
+9,ML Engineer,5,MSc,7.97,"AWS,Power BI,Python,TensorFlow,CSS,Machine Learning,Java",5,3,Google Cloud,1
+10,Backend Developer,2,MSc,7.71,"Numpy,Docker,REST API,TypeScript,Django",0,3,None,0
+11,Data Analyst,3,MSc,7.52,"Excel,SQL,HTML",3,0,Google Cloud,0
+12,Data Engineer,3,MCA,7.25,"Kafka,AWS,SQL,Python,Spark,Django",1,1,Google Cloud,1
+13,Backend Developer,7,BTech,6.64,"Python,Java,CSS,Power BI",0,1,Azure,0
+14,Data Engineer,0,BCA,7.99,"Kafka,Docker,SQL,AWS,Python",6,0,Databricks,1
+15,Backend Developer,8,BTech,9.14,"Github,REST API,Linux,Java,React,Django",0,2,None,0
+16,Frontend Developer,4,BTech,9.02,"HTML,CSS,Spark,TypeScript,JavaScript",1,3,Databricks,1
+17,Backend Developer,1,MTech,9.46,"Docker,SQL,REST API,Python,Django",0,1,Azure,1
+18,Frontend Developer,6,BCA,7.62,Machine Learning,0,3,Databricks,0
+19,Data Analyst,5,BSc,6.6,"Docker,Power BI,Python,CSS,TypeScript,Tableau,Excel",4,3,Databricks,1
+20,Backend Developer,5,BCA,7.6,"SQL,REST API,Python,Power BI,Java,Excel,React,Django",2,2,Databricks,1
+21,ML Engineer,0,MTech,6.9,"Numpy,Python,TensorFlow,HTML,TypeScript,JavaScript",4,0,AWS,0
+22,Data Engineer,0,BCA,7.45,"Python,Docker,SQL,Power BI",0,0,Google Cloud,0
+23,Data Analyst,1,MTech,8.09,"Numpy,Power BI,Python,Spark,Java,TypeScript,Tableau,Excel",0,2,Google Cloud,1
+24,ML Engineer,8,BTech,8.6,"Numpy,Pandas,Power BI,Python,TensorFlow,Machine Learning,Git",0,3,None,1
+25,Backend Developer,2,BSc,7.19,"Python,SQL,Linux,C++",6,2,AWS,0
+26,Data Engineer,1,MCA,7.56,"Kafka,AWS,SQL,Python,React,Django",4,3,None,0
+27,Data Engineer,1,BCA,6.99,"TensorFlow,SQL,AWS",6,3,AWS,0
+28,Data Engineer,0,BTech,8.71,"Kafka,SQL,AWS,Power BI,Python,Spark,Tableau",2,3,Google Cloud,1
+29,Data Analyst,5,BTech,7.49,"Python,Github,Tableau",3,1,Databricks,0
+30,Frontend Developer,3,BSc,7.71,"TensorFlow,HTML,Machine Learning,TypeScript,Excel,React,REST API,JavaScript",2,1,AWS,1
+31,Data Analyst,2,MCA,6.15,"SQL,Power BI,Python,Tableau,Excel,React,C++",4,1,AWS,1
+32,Data Analyst,2,BSc,6.22,"SQL,TensorFlow,Tableau,Linux,REST API",2,3,Azure,0
+33,Frontend Developer,1,MTech,8.98,"Github,Kafka,CSS,Excel,React,JavaScript",3,3,Databricks,0
+34,Backend Developer,7,MTech,8.59,"SQL,Pandas,REST API,Python,Power BI,Spark,Django",5,1,None,1
+35,Data Engineer,7,MSc,7.58,,5,2,AWS,0
+36,Data Engineer,0,MCA,7.53,Linux,2,1,Google Cloud,0
+37,Data Engineer,7,BTech,6.77,"Kafka,SQL,AWS,Spark,REST API",4,0,Google Cloud,1
+38,Frontend Developer,6,MCA,8.96,"HTML,React,Django",4,0,AWS,0
+39,ML Engineer,8,BCA,8.72,"Python,Java,Excel,C++",3,3,Azure,0
+40,Data Analyst,5,MSc,8.25,"SQL,Pandas,Power BI,HTML,CSS,Tableau,Excel,Django",1,0,Azure,1
+41,Data Analyst,3,BSc,6.6,"SQL,Power BI,HTML,Tableau,Excel,C++",1,2,Databricks,0
+42,Data Engineer,0,BTech,9.49,"Kafka,AWS,SQL,Python,Spark",5,2,AWS,1
+43,ML Engineer,1,MSc,7.68,"Github,Spark,Django,Machine Learning",4,0,Azure,0
+44,Frontend Developer,0,MTech,8.53,"Pandas,HTML,CSS,Git,Linux,JavaScript",2,0,Azure,0
+45,Backend Developer,5,BCA,6.28,"Docker,SQL,REST API,TensorFlow,Java,TypeScript,Django",1,1,Databricks,1
+46,Frontend Developer,3,MTech,7.84,"Docker,HTML,CSS,TypeScript,C++",3,0,Azure,0
+47,Data Analyst,1,MTech,8.03,"SQL,Power BI,Python,Machine Learning,Tableau,Excel,Linux",0,2,Azure,1
+48,Data Analyst,5,BCA,6.14,"Excel,SQL,TypeScript",1,2,AWS,0
+49,Data Engineer,8,MTech,7.56,"Kafka,SQL,Python,Machine Learning,TypeScript,React",6,3,Azure,1
+50,ML Engineer,4,BTech,6.31,"Numpy,Pandas,Python,TensorFlow,Spark,Machine Learning,TypeScript,JavaScript",2,3,None,1
+51,ML Engineer,8,MCA,9.31,Numpy,4,0,Databricks,0
+52,ML Engineer,2,BTech,7.48,"Numpy,Python,JavaScript",1,0,Google Cloud,0
+53,ML Engineer,5,BTech,6.9,"Numpy,Pandas,Python,TensorFlow,Machine Learning,Java,React,REST API",6,1,None,1
+54,ML Engineer,1,MCA,7.48,"Git,CSS,REST API",5,3,AWS,0
+55,Data Engineer,5,MSc,9.71,"Kafka,AWS,SQL,Linux,C++",5,1,None,1
+56,Backend Developer,5,BCA,7.32,"Docker,SQL,REST API,Python,Django",4,1,Azure,1
+57,Backend Developer,7,BSc,9.45,"Docker,REST API,Python,TensorFlow,CSS,Django",0,2,Google Cloud,1
+58,Backend Developer,2,MSc,8.95,"Kafka,Docker,SQL,REST API,Python,TypeScript,Django",5,1,None,1
+59,Backend Developer,7,BSc,6.74,SQL,3,1,Databricks,0
+60,Data Analyst,7,MSc,8.45,"SQL,Power BI,TensorFlow,Excel,C++",0,1,None,0
+61,ML Engineer,6,MSc,7.9,"Python,Pandas,Machine Learning",0,0,Google Cloud,0
+62,ML Engineer,7,BTech,6.16,"Pandas,Python,HTML,Spark,Machine Learning,Java,React",2,2,Databricks,0
+63,ML Engineer,3,BSc,8.86,"TensorFlow,SQL,Django,Power BI",3,3,Google Cloud,0
+64,Data Analyst,4,MTech,7.38,"Numpy,Docker,SQL,Python,Linux,Django",5,2,Google Cloud,0
+65,Data Analyst,5,BSc,8.31,"SQL,AWS,Java,Tableau,Excel,REST API",2,1,AWS,1
+66,Data Analyst,7,BTech,7.48,Excel,2,3,Databricks,0
+67,ML Engineer,3,MCA,8.59,"Numpy,TensorFlow,Machine Learning",5,2,Databricks,1
+68,Data Analyst,5,BSc,6.06,"Git,SQL,Tableau,Power BI",4,0,Google Cloud,0
+69,Data Engineer,1,BTech,8.63,SQL,3,3,Databricks,0
+70,ML Engineer,6,MSc,6.25,"Numpy,Kafka,Pandas,Power BI,Python,TensorFlow,Machine Learning,React",3,0,AWS,1
+71,Frontend Developer,3,BCA,7.98,"Power BI,Spark,TypeScript,React,Django",1,0,Databricks,0
+72,Data Engineer,8,BSc,9.09,"Kafka,SQL,Pandas,Python,Spark,Django",6,0,AWS,1
+73,ML Engineer,8,MTech,7.24,"Python,Spark,Machine Learning",6,3,Google Cloud,0
+74,Backend Developer,3,MSc,6.21,"Docker,AWS,Django,REST API",3,0,None,0
+75,Frontend Developer,2,MSc,8.44,"TensorFlow,HTML,CSS,Linux,React,C++",6,1,Databricks,1
+76,Data Engineer,8,MTech,9.55,"Python,AWS",0,0,AWS,0
+77,Frontend Developer,5,BTech,7.76,"Excel,AWS,Pandas",1,3,Azure,0
+78,ML Engineer,1,MCA,6.18,"Numpy,Pandas,Power BI,Python,TensorFlow,CSS,Machine Learning,REST API",5,0,AWS,1
+79,Frontend Developer,0,BCA,6.86,"Docker,Pandas,HTML,CSS,TypeScript,Git,React,JavaScript",2,0,Databricks,1
+80,Backend Developer,5,MCA,7.48,"Docker,AWS,Python,Excel,REST API",2,0,None,0
+81,Frontend Developer,8,BCA,7.65,"HTML,Spark",6,3,Databricks,0
+82,Data Engineer,4,MSc,7.96,"Numpy,Kafka,SQL,AWS,Pandas,Python,Machine Learning,Git",1,2,None,0
+83,Data Engineer,7,MSc,9.54,"SQL,AWS,Pandas,Python,HTML,Spark,Django",4,3,Databricks,1
+84,Frontend Developer,0,BCA,7.96,"TensorFlow,Pandas,Java,Tableau",3,0,AWS,0
+85,Backend Developer,4,MSc,7.26,"Docker,SQL,Pandas,REST API",3,2,Databricks,0
+86,Backend Developer,8,MTech,6.14,"Docker,SQL,Python,TypeScript,Django",3,1,Databricks,1
+87,Backend Developer,8,MTech,7.43,Python,6,3,Databricks,0
+88,Backend Developer,2,BCA,9.64,"Docker,SQL,REST API,Python,Django",1,2,None,1
+89,ML Engineer,8,MTech,8.41,"TensorFlow,Pandas,Machine Learning",0,2,Azure,1
+90,Frontend Developer,4,BSc,9.54,"Docker,React,JavaScript",6,2,Databricks,0
+91,Data Engineer,8,BTech,7.53,,6,2,Google Cloud,0
+92,Data Analyst,8,BCA,8.41,"Github,AWS,Python,HTML,TypeScript,Tableau,Excel",4,1,Google Cloud,1
+93,Frontend Developer,2,MTech,7.87,"AWS,HTML,CSS,Machine Learning,TypeScript,React,Django,JavaScript",1,1,None,1
+94,ML Engineer,0,BSc,6.52,"Numpy,Pandas,Python,TensorFlow,Machine Learning,REST API,JavaScript",2,1,Databricks,1
+95,Data Engineer,4,MCA,6.92,"Kafka,Github,AWS,SQL,C++,Python,Spark,JavaScript",6,0,Google Cloud,1
+96,Frontend Developer,6,BSc,6.3,"Power BI,HTML,CSS,TypeScript,Excel,JavaScript",2,3,Google Cloud,1
+97,ML Engineer,8,MCA,9.11,"Numpy,React,JavaScript,Machine Learning",6,1,Google Cloud,1
+98,Backend Developer,3,BTech,7.1,"Docker,SQL,HTML",5,1,None,0
+99,Data Engineer,2,BTech,6.8,"Kafka,AWS,SQL,Python,Spark,Git,Excel,Linux",1,3,Google Cloud,1
+100,ML Engineer,2,BCA,7.54,"Numpy,SQL,Python,TensorFlow,Java,JavaScript",2,3,Google Cloud,0
+101,Data Engineer,2,MCA,7.01,"Kafka,AWS,SQL,Python,Spark,Git",3,1,Azure,1
+102,ML Engineer,3,MCA,9.09,"React,Pandas",2,1,Azure,0
+103,Data Engineer,2,MCA,9.51,"Numpy,Kafka,Github,SQL,Python,HTML,Spark,Tableau",1,1,Databricks,1
+104,Frontend Developer,6,BTech,6.16,"CSS,React",1,1,Google Cloud,0
+105,Frontend Developer,3,MTech,6.39,"Github,SQL,C++,Power BI,HTML,CSS,TypeScript,React,JavaScript",1,0,None,1
+106,Data Engineer,5,BSc,7.05,"Git,Kafka,SQL,Spark",1,3,AWS,0
+107,Data Engineer,8,BCA,6.57,"React,AWS,SQL,Spark",0,3,Google Cloud,0
+108,Frontend Developer,0,MTech,9.1,"HTML,TypeScript,React,JavaScript,C++",5,3,Azure,1
+109,Frontend Developer,0,MCA,6.9,"Github,Python,HTML,CSS,Linux,TypeScript,Tableau,React",2,2,Google Cloud,0
+110,Data Engineer,6,MTech,9.58,"AWS,SQL,Power BI,Python,TensorFlow,Git,C++",2,2,AWS,1
+111,Data Analyst,5,MTech,7.11,"Kafka,SQL,Power BI,Python,Tableau,Excel,React",3,1,AWS,1
+112,Frontend Developer,1,MSc,8.12,"Kafka,AWS",1,1,Databricks,0
+113,Backend Developer,0,BTech,7.69,"AWS,Pandas,TypeScript",0,1,Google Cloud,0
+114,ML Engineer,4,BSc,6.73,"Python,TensorFlow,Kafka,Machine Learning",2,1,Databricks,0
+115,Backend Developer,8,MSc,9.43,"Python,Docker,SQL,CSS",0,0,Azure,1
+116,Data Engineer,3,MCA,7.61,"Kafka,AWS,Spark,Java,Git,Excel,C++",3,0,Databricks,0
+117,ML Engineer,0,BCA,9.43,"Numpy,Pandas,Python,TensorFlow,Machine Learning,Django",3,0,Google Cloud,1
+118,Data Analyst,0,MCA,7.38,"Numpy,Excel,Spark,Power BI",6,0,None,0
+119,ML Engineer,7,BTech,6.85,"SQL,Linux",2,2,Databricks,0
+120,Backend Developer,4,MCA,6.39,"Github,Docker,SQL,REST API,Tableau,Linux,Django",2,3,AWS,1
+121,Data Engineer,7,BCA,7.29,"Kafka,Docker,Github,Python,Spark,Tableau",1,0,None,0
+122,ML Engineer,5,BCA,9.78,"Pandas,Python,Machine Learning,Excel,Linux",3,1,Databricks,1
+123,Backend Developer,7,MSc,9.63,"Python,REST API",3,1,AWS,0
+124,Data Engineer,3,MCA,7.97,"Kafka,AWS,SQL,Python,Spark",3,1,Databricks,1
+125,Frontend Developer,2,BCA,8.15,"Excel,Linux,TypeScript,JavaScript",4,0,Databricks,0
+126,Frontend Developer,8,BSc,8.75,"Github,HTML,Machine Learning,Java,TypeScript",2,0,Azure,0
+127,Backend Developer,3,BTech,8.61,"Github,Docker,SQL,REST API,Python,Linux,Django,C++",4,2,AWS,1
+128,Frontend Developer,4,BTech,7.34,HTML,1,2,None,0
+129,Frontend Developer,8,MSc,8.44,"HTML,Django",2,3,Databricks,0
+130,Backend Developer,4,MTech,9.56,,2,2,None,0
+131,Data Engineer,7,MCA,9.5,"Numpy,Docker,Spark,Django",6,3,Databricks,0
+132,ML Engineer,3,BTech,9.56,"Python,TensorFlow,TypeScript,React,JavaScript",3,3,Google Cloud,0
+133,Data Engineer,6,BTech,8.26,"Python,Kafka,AWS,Spark",1,2,None,1
+134,Frontend Developer,5,BTech,8.0,"Numpy,Linux,TypeScript",3,0,AWS,0
+135,Frontend Developer,2,BCA,6.03,"AWS,SQL,Python,HTML,CSS,TypeScript,Excel,React,JavaScript",2,1,None,0
+136,Backend Developer,4,BTech,8.46,"TensorFlow,Linux,REST API",0,0,AWS,0
+137,Frontend Developer,2,MTech,9.15,,5,3,Azure,0
+138,Data Analyst,1,MTech,6.41,"Python,Git,Tableau",0,2,Google Cloud,0
+139,Data Engineer,6,BTech,7.31,"CSS,HTML,AWS,Git",1,2,Databricks,0
+140,Data Analyst,8,MSc,9.54,"Github,TypeScript,REST API",0,2,AWS,0
+141,ML Engineer,0,BSc,7.3,"Numpy,Python",5,3,Google Cloud,0
+142,Frontend Developer,0,BCA,7.18,"Numpy,Kafka,Python,HTML,CSS,TypeScript,React",5,1,Azure,0
+143,Data Analyst,4,MSc,9.52,"Kafka,SQL,Pandas,Power BI,Python,Spark,Tableau,Excel",3,1,AWS,1
+144,Data Analyst,2,MCA,7.72,"Kafka,Github,AWS,Power BI,Excel",5,3,Azure,0
+145,Data Analyst,8,BTech,7.53,"Pandas,Power BI,Python,Excel,C++",5,2,Databricks,1
+146,ML Engineer,6,MCA,6.53,"Kafka,C++",4,1,Databricks,0
+147,Backend Developer,5,BCA,7.86,"Docker,SQL,REST API,Python,Java,Django",1,1,Azure,1
+148,Backend Developer,2,BSc,9.73,,1,1,None,0
+149,Backend Developer,8,MSc,8.27,"Python,SQL,Django",4,3,AWS,1
+150,Backend Developer,5,BCA,6.64,"Docker,SQL,REST API,Python,Java,Linux,Django",1,2,Azure,1
+151,Data Analyst,1,BCA,8.09,"Docker,SQL,Power BI,Python,Tableau,Excel,React,C++",6,2,AWS,1
+152,Frontend Developer,1,BSc,6.84,"Kafka,AWS,HTML,CSS,Linux,Spark,TypeScript,React,JavaScript",2,3,None,1
+153,Data Engineer,7,MSc,7.97,Spark,3,0,Databricks,0
+154,Data Analyst,8,MSc,7.82,"Kafka,Power BI,Python,HTML,Tableau,Django",6,2,Google Cloud,1
+155,Backend Developer,5,BTech,7.7,"Docker,SQL,REST API,Python,Power BI,Spark,Machine Learning,Django",4,2,Azure,1
+156,Frontend Developer,6,BSc,7.36,"Python,TensorFlow,HTML,CSS,REST API,JavaScript",4,0,None,0
+157,Frontend Developer,1,BTech,8.74,"Github,HTML,CSS",5,1,AWS,0
+158,Data Analyst,2,BTech,6.79,"Python,SQL,Power BI",4,3,AWS,0
+159,Frontend Developer,6,MTech,6.86,"HTML,React",5,2,Azure,0
+160,Backend Developer,0,BTech,8.05,"Java,Spark,Linux,REST API",0,1,None,0
+161,Backend Developer,3,BSc,7.43,"Docker,AWS,Pandas,REST API,CSS,Django",0,0,AWS,0
+162,Frontend Developer,2,BCA,8.56,"C++,HTML,CSS,Java,TypeScript,React,JavaScript",6,1,Databricks,1
+163,Backend Developer,4,MSc,9.54,"Github,Docker,SQL,Pandas,REST API,Python,Git,Django,JavaScript",6,1,Databricks,1
+164,Data Analyst,7,MSc,9.68,"Docker,SQL,TensorFlow,Spark,Django",4,2,AWS,0
+165,Data Analyst,0,BCA,9.63,"SQL,AWS,Power BI,Python,HTML,Git,REST API",2,2,Google Cloud,0
+166,Data Analyst,1,BTech,7.2,"AWS,TypeScript,C++",1,2,AWS,0
+167,Frontend Developer,2,MCA,8.34,"HTML,React,Django,Tableau",1,1,Google Cloud,0
+168,Frontend Developer,5,BTech,9.69,"React,TypeScript,REST API,AWS",0,0,Azure,0
+169,Data Engineer,4,BSc,6.85,"Kafka,Python,TensorFlow,CSS,C++",3,1,AWS,0
+170,Backend Developer,8,BTech,7.59,"Docker,SQL,REST API,Python,Django",3,1,Google Cloud,1
+171,ML Engineer,2,BSc,9.68,"Kafka,Pandas,Python,TensorFlow,HTML,CSS,Machine Learning,Linux",2,0,Google Cloud,0
+172,Backend Developer,6,MCA,6.81,TypeScript,3,2,AWS,0
+173,Frontend Developer,1,BTech,6.53,"CSS,Linux,React,Django,C++",5,1,Azure,0
+174,ML Engineer,3,MCA,7.99,"Numpy,Pandas,Python,TensorFlow,Machine Learning",0,1,None,1
+175,Backend Developer,0,BTech,9.16,"Python,Docker,SQL,Django",3,0,AWS,1
+176,ML Engineer,3,MSc,8.98,"Numpy,Docker,Pandas,Python,TensorFlow,HTML,Machine Learning,Tableau,C++",4,3,AWS,1
+177,Backend Developer,1,MTech,9.01,"Excel,Pandas,JavaScript",5,0,Azure,0
+178,Backend Developer,1,MSc,8.61,"TensorFlow,Kafka,TypeScript,Machine Learning",3,0,None,0
+179,ML Engineer,2,MTech,9.8,"C++,Spark,REST API",6,1,Azure,0
+180,ML Engineer,0,MSc,9.21,"Numpy,Pandas,Machine Learning",4,3,AWS,1
+181,Data Engineer,3,BCA,8.03,"Kafka,SQL,AWS,Python,Spark",2,3,Azure,1
+182,Frontend Developer,6,BSc,8.48,"TypeScript,JavaScript",4,1,Google Cloud,0
+183,ML Engineer,5,BCA,8.46,,3,0,Azure,0
+184,Data Engineer,0,BCA,8.83,"Kafka,SQL,Python,TensorFlow,HTML,Spark,Excel",4,3,Google Cloud,1
+185,Data Analyst,8,BSc,8.89,REST API,0,0,Databricks,0
+186,Data Engineer,8,BTech,7.26,"Kafka,AWS,SQL,Spark",4,3,AWS,1
+187,Backend Developer,1,MSc,6.83,"Docker,SQL,REST API,Python,Django",1,1,Google Cloud,1
+188,Data Engineer,7,BTech,6.26,"Pandas,AWS,SQL,Spark",1,1,AWS,0
+189,Data Analyst,1,MCA,9.46,"Excel,SQL",5,2,Google Cloud,0
+190,Backend Developer,5,MTech,7.57,"Github,Docker,SQL,Kafka,REST API,TensorFlow,Tableau,Django",4,0,Azure,1
+191,Backend Developer,7,MTech,8.62,"Python,TensorFlow,REST API,Tableau",2,3,Databricks,0
+192,Data Analyst,8,BCA,8.06,"Numpy,Pandas,Power BI,Python,CSS,Tableau,Excel",1,0,None,1
+193,Data Engineer,7,MCA,7.51,"Kafka,AWS,Python,Spark,JavaScript",1,1,Azure,1
+194,Frontend Developer,2,MCA,6.62,"AWS,SQL,C++,Power BI,HTML,CSS,TypeScript,React,JavaScript",2,1,Google Cloud,1
+195,Frontend Developer,4,BSc,6.08,"SQL,AWS,TensorFlow,HTML,CSS,Tableau,React",4,2,Databricks,0
+196,Data Engineer,2,MCA,6.7,"Python,Kafka,AWS,SQL",2,1,Azure,0
+197,Backend Developer,4,BTech,9.52,"Docker,SQL,REST API,Python,Power BI,Django,C++",6,3,Azure,1
+198,Frontend Developer,0,MSc,7.06,"Git,HTML,JavaScript",2,0,Databricks,0
+199,Backend Developer,3,MSc,7.65,"Kafka,Docker,REST API,Python,Machine Learning,Django,C++",5,2,Google Cloud,1
+200,Frontend Developer,1,MTech,7.9,"React,CSS,TypeScript,JavaScript",2,3,Google Cloud,1
+201,Data Engineer,8,BTech,7.07,"Kafka,Docker,AWS,SQL,Spark",3,1,Databricks,1
+202,Data Analyst,2,BSc,6.29,,4,0,Google Cloud,0
+203,Data Analyst,8,MTech,7.38,,5,2,Google Cloud,0
+204,Data Engineer,1,MSc,8.11,"Kafka,AWS,SQL,Python,Spark",5,2,None,1
+205,Backend Developer,3,MTech,7.18,"Kafka,Docker,SQL,Pandas,REST API,Python,TensorFlow,React,Django",4,3,Google Cloud,1
+206,Data Analyst,3,MSc,8.87,"Numpy,Power BI,TensorFlow,Tableau,Excel",4,1,Google Cloud,1
+207,Data Engineer,4,BTech,9.35,REST API,4,1,Azure,0
+208,Data Analyst,0,BSc,9.53,"Excel,SQL,TypeScript",3,0,None,0
+209,Data Engineer,4,BTech,7.78,"Kafka,SQL,AWS,Python,Spark",5,0,Databricks,1
+210,Data Engineer,8,BTech,8.75,"Github,AWS,Pandas,Python,TensorFlow,Spark",1,0,Azure,0
+211,Data Engineer,8,MCA,9.51,"TensorFlow,Kafka,Tableau",1,0,None,0
+212,Backend Developer,1,BSc,8.48,"Numpy,Docker,SQL,REST API,Python,HTML,Spark,Linux,Django",2,2,Azure,1
+213,Data Analyst,0,BTech,7.61,"Github,SQL,Power BI,Python,Machine Learning,Tableau,Excel,React,JavaScript",5,1,Azure,1
+214,Data Engineer,4,MTech,8.91,"Github,SQL,Python,CSS,TypeScript",1,3,Databricks,0
+215,Data Analyst,3,BTech,6.98,"Kafka,Linux,TypeScript,REST API",2,0,Google Cloud,0
+216,Data Analyst,0,BCA,6.2,"Numpy,SQL,Python,Java,Tableau,Excel,React",0,3,Google Cloud,0
+217,Backend Developer,6,MTech,6.48,"Numpy,Docker,SQL,REST API,Python,Power BI,Java,Django",3,2,AWS,1
+218,Frontend Developer,8,MCA,9.02,"Kafka,Java,Power BI",6,1,Azure,0
+219,Backend Developer,1,BSc,8.4,"Docker,SQL,REST API,Python,Django",3,1,None,1
+220,Data Engineer,8,MCA,9.6,"Kafka,SQL,Pandas,Python,TypeScript",6,1,Azure,1
+221,ML Engineer,7,BTech,8.99,CSS,0,2,Databricks,0
+222,Frontend Developer,3,BSc,7.96,"C++,HTML,CSS,Linux,Machine Learning,Java,TypeScript,React,JavaScript",1,3,Google Cloud,1
+223,ML Engineer,2,MSc,9.29,"Numpy,Kafka,Python,TensorFlow,Machine Learning,Git,Linux",4,2,None,1
+224,Data Analyst,7,MTech,9.53,"Numpy,SQL,Machine Learning,Linux,JavaScript",4,2,None,0
+225,Data Engineer,7,BCA,6.28,"Kafka,SQL,AWS,Python,Spark,Tableau,JavaScript",5,1,AWS,1
+226,Data Analyst,5,MCA,6.12,"Kafka,Power BI,Java,Tableau,React",4,1,AWS,0
+227,Frontend Developer,7,BSc,6.13,,1,3,Google Cloud,0
+228,Data Analyst,0,MSc,7.19,"SQL,Power BI,Python,Spark,TypeScript,Tableau,Excel,React",4,3,None,1
+229,Backend Developer,6,BSc,6.85,"Numpy,Github,SQL,Pandas,REST API,Git,Django",5,3,Databricks,1
+230,Frontend Developer,2,BCA,6.51,"CSS,TypeScript,Excel,React,REST API,JavaScript",5,0,None,0
+231,ML Engineer,5,MSc,9.72,"Git,TensorFlow",0,1,Databricks,0
+232,Data Analyst,7,MTech,7.74,"Docker,JavaScript,Power BI",4,0,None,0
+233,ML Engineer,0,BTech,8.62,"Numpy,Docker,Pandas,Python,TensorFlow,Machine Learning",1,1,None,1
+234,Data Engineer,2,BTech,9.4,"Kafka,SQL,Spark",1,1,Azure,0
+235,Frontend Developer,6,BSc,9.57,"React,TypeScript,Django,JavaScript",5,3,Azure,1
+236,ML Engineer,3,MCA,9.02,"TensorFlow,Pandas,Machine Learning",1,0,Azure,0
+237,ML Engineer,5,BTech,8.13,"Kafka,Excel,Pandas",6,3,Azure,0
+238,Frontend Developer,4,MSc,8.65,"HTML,React,JavaScript",2,3,None,1
+239,ML Engineer,3,MCA,9.53,"Numpy,Python,TensorFlow,Machine Learning,Git,Excel",5,1,Google Cloud,1
+240,Frontend Developer,3,MSc,8.38,"Power BI,HTML,CSS,React,JavaScript",1,1,AWS,0
+241,Backend Developer,0,MSc,7.69,,5,3,None,0
+242,Frontend Developer,5,BTech,8.5,"Github,Docker,HTML,CSS,React",3,1,Azure,1
+243,ML Engineer,1,BSc,9.66,"Numpy,AWS,Power BI,Spark,C++",4,0,None,0
+244,Data Engineer,4,MSc,7.67,"Kafka,AWS,SQL,Spark",2,2,Databricks,1
+245,Data Analyst,6,MTech,7.73,"CSS,SQL,JavaScript",5,2,None,0
+246,Frontend Developer,6,MCA,6.07,Github,6,2,AWS,0
+247,ML Engineer,5,MCA,6.13,"Python,Kafka",0,3,Databricks,0
+248,ML Engineer,7,BTech,9.15,"Pandas,Python,Spark,Machine Learning,C++",3,3,AWS,1
+249,Backend Developer,8,MCA,7.76,"Tableau,C++",1,1,Azure,0
+250,Backend Developer,0,BCA,6.56,"Python,Docker,CSS,C++",6,2,None,0
+251,ML Engineer,0,MCA,6.4,"Numpy,SQL,Pandas,Python,TensorFlow,HTML,Java",6,2,Google Cloud,1
+252,Data Analyst,7,BTech,8.46,"Python,Docker,SQL,Power BI",1,3,Databricks,0
+253,Data Analyst,5,MTech,6.82,"Python,SQL,Pandas,Power BI",6,2,AWS,1
+254,Frontend Developer,5,BTech,7.8,"Github,TypeScript,Machine Learning",3,2,Google Cloud,0
+255,Data Analyst,8,MCA,8.36,"Docker,SQL,Power BI,Python,CSS,Machine Learning,Tableau,Excel,Linux",2,3,AWS,1
+256,Frontend Developer,3,MSc,9.57,"Python,HTML,React,Power BI",2,3,Google Cloud,0
+257,Data Engineer,6,BCA,6.67,"Kafka,AWS,Spark,Machine Learning,TypeScript,React,C++",5,3,AWS,1
+258,Data Analyst,3,MSc,7.7,"Power BI,Python,Tableau,Django,C++",6,1,Databricks,1
+259,Backend Developer,0,BTech,8.25,"Docker,SQL",3,2,None,0
+260,Frontend Developer,3,BTech,9.68,"HTML,CSS,TypeScript,React,JavaScript",2,1,None,1
+261,Data Engineer,6,MCA,8.47,"Kafka,SQL,AWS,Power BI,Spark,JavaScript",1,2,Azure,1
+262,ML Engineer,3,BCA,9.71,"Numpy,TensorFlow",3,0,None,0
+263,Data Analyst,1,MSc,9.7,"AWS,Power BI,Python,Spark,Java",1,0,Azure,0
+264,Data Engineer,0,BTech,9.3,"Numpy,Kafka,SQL,AWS,Python,TensorFlow,Spark",6,0,Databricks,1
+265,Frontend Developer,1,MTech,6.35,"React,HTML,CSS,TypeScript",5,0,Google Cloud,0
+266,Data Analyst,5,MTech,7.69,"Excel,Power BI",1,1,AWS,0
+267,Backend Developer,3,MCA,6.96,"Github,Docker,SQL,Spark,React,Django",3,1,Google Cloud,0
+268,Frontend Developer,1,BCA,7.43,"Github,HTML,CSS,TypeScript,Excel,React,JavaScript",6,0,None,1
+269,Frontend Developer,8,BCA,9.61,"AWS,HTML,Linux,TypeScript,React,JavaScript",5,0,None,1
+270,ML Engineer,5,MCA,7.2,"Numpy,Docker,SQL,Pandas,Python,TensorFlow,Spark,Machine Learning,Linux",5,3,Azure,1
+271,Data Analyst,8,BSc,6.8,"Power BI,CSS,Git,Excel,React",0,3,Google Cloud,0
+272,Data Analyst,8,BSc,9.32,"Numpy,SQL,Power BI,Python,TensorFlow,TypeScript,Tableau,REST API",6,2,None,1
+273,Data Engineer,3,MCA,8.17,"Spark,C++",5,2,None,0
+274,ML Engineer,1,MSc,7.94,"Numpy,TensorFlow,HTML,Machine Learning,Tableau,Django",2,2,AWS,0
+275,Data Engineer,1,BTech,8.05,"SQL,Spark",4,3,Azure,0
+276,Data Analyst,4,BSc,9.06,"Python,REST API",0,2,None,0
+277,Backend Developer,0,BCA,9.4,"Docker,SQL,Django,REST API",4,3,Azure,1
+278,Data Analyst,2,MTech,7.79,"SQL,Pandas,AWS,Excel,JavaScript",0,3,AWS,0
+279,ML Engineer,8,BCA,6.61,,4,3,AWS,0
+280,Backend Developer,6,MTech,6.47,"Docker,SQL,AWS,Pandas,Python,Machine Learning,JavaScript",5,0,None,0
+281,Data Engineer,8,MTech,6.87,"Python,Java,SQL,Spark",4,0,Azure,0
+282,ML Engineer,5,MCA,6.35,"Python,TensorFlow,Pandas,Machine Learning",5,0,Azure,1
+283,Data Analyst,0,BSc,7.14,"React,SQL,Django",4,2,Databricks,0
+284,Data Analyst,6,BSc,6.67,"Python,HTML,Power BI",4,0,Azure,0
+285,Data Engineer,7,MTech,8.95,"React,Excel,CSS,TypeScript",6,2,None,0
+286,Frontend Developer,3,MCA,8.02,"SQL,HTML,Machine Learning,React,REST API,JavaScript",3,2,None,0
+287,Data Analyst,0,BTech,9.63,"Github,Kafka,SQL,Power BI,Python,Spark,TypeScript,Tableau,Excel",1,0,None,1
+288,Backend Developer,4,MCA,9.69,"Python,TensorFlow,Django,REST API",6,1,Databricks,1
+289,Data Analyst,5,MSc,9.06,"Excel,SQL,Tableau,Power BI",1,0,Databricks,1
+290,ML Engineer,1,BSc,9.22,TensorFlow,1,1,AWS,0
+291,Data Analyst,7,MCA,8.83,"Github,SQL,Power BI,Python,CSS,Tableau",0,3,None,1
+292,Backend Developer,8,BCA,7.36,"Github,SQL,Linux,Excel,React",4,0,Databricks,0
+293,ML Engineer,7,MSc,6.64,"Numpy,Github,Pandas,Python,TensorFlow,Machine Learning,C++",0,0,None,1
+294,Data Analyst,4,MTech,8.85,"Python,Excel,SQL",6,2,Databricks,1
+295,Backend Developer,8,MSc,9.78,"Numpy,Docker,SQL,Pandas,REST API,Python,Spark,Django,C++",2,2,Google Cloud,1
+296,Data Analyst,3,MTech,7.36,"Git,CSS,Pandas",5,1,Google Cloud,0
+297,ML Engineer,3,MSc,6.77,"Numpy,Github,Docker,Pandas,Machine Learning",4,3,Google Cloud,0
+298,Data Analyst,1,MCA,8.61,"Numpy,SQL,Power BI,Python,TypeScript,Tableau,Excel",4,3,Databricks,1
+299,ML Engineer,5,BCA,7.91,"Numpy,Pandas,Python,TensorFlow,HTML,Machine Learning,Linux,REST API",4,2,Databricks,1
+300,Backend Developer,6,MSc,6.0,"Docker,SQL,REST API,Python,Django",2,0,None,1
+301,Frontend Developer,1,BCA,8.84,"Github,SQL,Linux,TypeScript,React,JavaScript",4,0,Azure,0
+302,Frontend Developer,6,MCA,8.75,"HTML,TypeScript,JavaScript",3,2,None,0
+303,Backend Developer,3,BTech,7.14,"Python,HTML,Machine Learning,TypeScript,Django",4,3,Azure,0
+304,Frontend Developer,2,MTech,6.76,"Numpy,HTML,CSS,TypeScript,JavaScript",2,0,None,0
+305,Data Engineer,4,BTech,7.02,"Kafka,Python,Spark,TypeScript,Tableau",4,0,None,0
+306,ML Engineer,8,BCA,6.92,"Numpy,Docker,Python,Linux,REST API",2,0,AWS,0
+307,Frontend Developer,8,MTech,8.43,"Python,Machine Learning,React,JavaScript,C++",6,2,Google Cloud,0
+308,Backend Developer,5,MSc,8.07,"Python,Docker,SQL,Django",5,2,Azure,1
+309,Backend Developer,5,MCA,8.23,"Docker,SQL,Pandas,Java,Tableau,Excel,REST API",1,0,Azure,1
+310,Frontend Developer,7,MSc,9.53,"React,TypeScript,JavaScript",0,0,Databricks,1
+311,Data Analyst,2,MSc,8.19,"SQL,Power BI,Python,Tableau,Git,Excel,Linux,JavaScript",3,0,Azure,1
+312,Data Analyst,4,BSc,6.19,"SQL,Pandas,Python,HTML,Machine Learning,Tableau,Excel,C++",3,2,Azure,1
+313,Backend Developer,4,BSc,7.55,"TensorFlow,Github,Machine Learning",4,1,None,0
+314,Backend Developer,6,BCA,8.13,"Github,Linux,Django",4,3,Google Cloud,0
+315,Data Analyst,2,MCA,7.89,"Github,Django,Power BI",4,2,None,0
+316,Frontend Developer,8,MTech,6.75,"SQL,AWS,HTML,Java,Excel",3,0,AWS,0
+317,Data Engineer,1,BSc,7.32,"AWS,Pandas,Python,CSS,Spark,Machine Learning",4,1,None,0
+318,Data Engineer,6,MCA,8.71,"Kafka,SQL,AWS,Python,Spark",2,1,None,1
+319,Data Analyst,1,MCA,7.37,"Python,Power BI",2,2,None,0
+320,ML Engineer,6,MSc,7.04,"Numpy,SQL,Pandas,AWS,Python,TensorFlow,Spark,Machine Learning,Tableau",3,2,Google Cloud,1
+321,Frontend Developer,2,BTech,9.08,"HTML,React",3,3,Google Cloud,0
+322,Data Engineer,0,MTech,7.0,Docker,2,0,Azure,0
+323,ML Engineer,5,MTech,8.42,"Numpy,AWS,Pandas,SQL,Python,TensorFlow,HTML,CSS",5,2,AWS,1
+324,ML Engineer,4,BSc,8.65,"Numpy,Kafka,Github,Pandas,Python,TensorFlow,Machine Learning,Java,Git",6,3,Databricks,1
+325,ML Engineer,1,MCA,9.3,"CSS,Pandas,C++",6,0,Databricks,0
+326,Backend Developer,0,MCA,7.48,"Docker,SQL,REST API,Python,TensorFlow,Spark,Tableau,Django,JavaScript",5,2,AWS,1
+327,Data Analyst,4,BCA,7.22,"Power BI,Python,HTML,Spark,Machine Learning,C++",1,1,AWS,0
+328,ML Engineer,3,MTech,9.47,"CSS,TensorFlow,React,TypeScript",3,1,Azure,0
+329,Frontend Developer,0,BTech,7.42,"C++,HTML,TypeScript,Git,Excel,JavaScript",6,0,Databricks,0
+330,Data Engineer,5,BCA,8.14,"Kafka,Docker,Python,HTML,Spark,React",5,1,Google Cloud,1
+331,ML Engineer,5,BCA,6.57,"Numpy,Pandas,Python,TensorFlow,Machine Learning",0,2,AWS,1
+332,ML Engineer,8,BSc,7.93,"Github,Excel,JavaScript",0,2,Google Cloud,0
+333,Data Engineer,0,MTech,8.17,"Kafka,AWS,Spark,TypeScript,JavaScript",1,2,Azure,0
+334,Data Analyst,8,BTech,7.99,,2,0,None,0
+335,Backend Developer,5,MCA,9.5,"Numpy,SQL,REST API,Python,Java,Django",2,3,Google Cloud,1
+336,Frontend Developer,8,BTech,9.78,"CSS,TypeScript,REST API",5,2,None,0
+337,Data Engineer,2,BTech,8.02,"Numpy,Kafka,AWS,SQL,Power BI,Python,Spark,Django",6,2,Google Cloud,1
+338,ML Engineer,5,BTech,9.39,"Numpy,Kafka,Pandas,Power BI,TensorFlow,Machine Learning,Django",6,0,AWS,1
+339,Backend Developer,8,BTech,6.53,"Python,Linux,REST API",3,1,Databricks,0
+340,Backend Developer,2,MTech,9.35,"Python,Kafka,REST API",0,1,Databricks,0
+341,Frontend Developer,8,BSc,8.71,"TensorFlow,Java,Pandas",1,1,None,0
+342,Frontend Developer,8,MCA,9.6,"AWS,TensorFlow,CSS,TypeScript,Tableau,React",4,1,Databricks,1
+343,ML Engineer,6,BSc,8.04,"TensorFlow,TypeScript,Pandas",4,0,AWS,0
+344,Data Engineer,1,MCA,6.16,"Kafka,Docker,SQL,HTML,Spark,Machine Learning,C++",0,1,None,0
+345,Backend Developer,7,BTech,7.11,"SQL,REST API,Python,CSS,Spark,Django",2,1,Google Cloud,1
+346,Data Analyst,8,BCA,9.63,"SQL,Power BI,Python,Machine Learning,Tableau,Excel,React",0,0,Databricks,1
+347,Data Engineer,3,MCA,7.51,"Excel,React,Pandas,Spark",1,0,Azure,0
+348,Frontend Developer,4,BTech,8.25,"REST API,Power BI",1,3,AWS,0
+349,Frontend Developer,6,BSc,9.33,CSS,3,0,None,0
+350,Data Engineer,4,BTech,8.15,SQL,1,1,Google Cloud,0
+351,Data Engineer,6,BSc,7.52,"Excel,Django",1,0,None,0
+352,Backend Developer,7,BTech,9.53,"Docker,AWS,Python,Machine Learning,Java,TypeScript,Django",5,3,Databricks,1
+353,Backend Developer,1,BTech,6.66,"Docker,Spark,Machine Learning,JavaScript,C++",5,1,None,0
+354,ML Engineer,6,BCA,7.57,"Numpy,Docker,Pandas,Python,TensorFlow,Machine Learning",5,3,Azure,1
+355,Data Analyst,3,MSc,9.43,"Docker,Pandas,Python,HTML,Java,Tableau",2,2,AWS,0
+356,ML Engineer,8,BSc,8.94,"Numpy,Kafka,Docker,Pandas,Python,TensorFlow,CSS,Machine Learning,Git",5,3,Google Cloud,1
+357,Data Engineer,8,BTech,8.96,"Kafka,AWS,CSS,Spark,Java,C++",5,0,AWS,1
+358,Data Engineer,6,BTech,8.66,"SQL,TensorFlow,Machine Learning,Linux,REST API",4,3,Databricks,0
+359,Data Analyst,0,BTech,6.62,"C++,Power BI",5,1,Google Cloud,0
+360,ML Engineer,2,BSc,8.76,"Python,Excel,Pandas",5,0,Google Cloud,0
+361,Data Engineer,8,BSc,8.27,"Kafka,Docker,SQL,AWS,Python,CSS,Spark,React,REST API",5,2,None,1
+362,Data Engineer,8,BSc,8.78,"Kafka,AWS,SQL,Spark,Machine Learning",5,0,AWS,1
+363,Frontend Developer,1,MCA,8.22,"SQL,HTML,Spark,TypeScript,Git,React,Django,JavaScript",2,0,Google Cloud,1
+364,Data Engineer,4,BSc,8.07,"Kafka,Power BI,TensorFlow,Excel,JavaScript",2,1,AWS,0
+365,Data Analyst,6,MSc,6.06,"Power BI,TypeScript,Tableau,Excel,React",2,1,Databricks,0
+366,Data Engineer,2,BSc,9.54,,2,1,None,0
+367,Backend Developer,0,MTech,6.16,"Numpy,Docker,SQL,AWS,REST API,Python,Tableau,Git,Django",2,2,None,1
+368,Backend Developer,3,MTech,8.42,Python,5,1,Google Cloud,0
+369,ML Engineer,4,MCA,9.07,"TensorFlow,Pandas,Machine Learning",6,0,AWS,1
+370,Frontend Developer,8,BCA,6.37,"Docker,TypeScript,REST API",5,0,Azure,0
+371,Data Engineer,5,MTech,8.16,"Python,Kafka,AWS,Spark",4,0,Databricks,1
+372,ML Engineer,7,MSc,7.41,"Numpy,Python,TensorFlow,Java,Git,React",5,1,AWS,0
+373,Backend Developer,2,MTech,7.17,"HTML,SQL,REST API",2,1,Databricks,0
+374,Data Engineer,1,MCA,7.16,"Kafka,SQL,AWS,Python,Spark,Git",1,0,Azure,1
+375,Backend Developer,3,BSc,7.69,"SQL,Tableau",6,3,None,0
+376,Backend Developer,0,BSc,9.02,"SQL,Django",2,0,Azure,0
+377,Data Engineer,5,BTech,8.66,"Kafka,SQL,AWS,Power BI,Python,Spark,JavaScript",1,0,None,1
+378,Data Analyst,2,MCA,7.31,"React,Pandas",5,1,Azure,0
+379,Frontend Developer,4,BCA,6.46,"HTML,CSS,TypeScript,React,Django",0,2,None,0
+380,Backend Developer,0,BSc,6.19,"AWS,REST API,CSS,Tableau,Django",3,1,AWS,0
+381,Data Analyst,3,BSc,9.02,"Excel,SQL",0,3,Google Cloud,0
+382,Frontend Developer,5,BCA,6.69,"Kafka,TypeScript,React,REST API,C++",3,3,Databricks,0
+383,Data Engineer,8,MSc,6.4,"SQL,AWS",2,3,Databricks,0
+384,Data Analyst,7,BSc,7.49,"SQL,AWS,Power BI,Python,HTML,Spark,Tableau,Excel,React",5,1,Google Cloud,1
+385,Frontend Developer,4,BSc,6.68,"Kafka,TensorFlow,HTML,TypeScript,Excel,React,Django,JavaScript",2,0,Google Cloud,0
+386,Frontend Developer,8,BSc,8.65,"React,Excel,CSS",1,3,Databricks,0
+387,Data Analyst,2,BTech,7.67,"Excel,CSS,Pandas,Tableau",2,2,Azure,0
+388,ML Engineer,1,BSc,9.1,"Numpy,AWS,Pandas,SQL,Python,TensorFlow,REST API",3,0,AWS,1
+389,ML Engineer,4,MSc,7.45,"TensorFlow,SQL,TypeScript,Machine Learning",5,1,Azure,0
+390,ML Engineer,3,BSc,6.43,"Python,REST API",3,3,Azure,0
+391,Data Analyst,0,BSc,6.9,"Git,SQL,JavaScript,C++",3,1,None,0
+392,Data Analyst,1,BSc,9.6,"Numpy,Docker,Python,HTML,Machine Learning",3,1,AWS,0
+393,Data Analyst,6,MTech,9.39,"Git,Django,Tableau",4,3,None,0
+394,Backend Developer,3,BTech,9.11,"Numpy,Docker,SQL,Python,Java,Tableau,Git,Django",2,1,Google Cloud,1
+395,Backend Developer,0,BCA,8.4,"Docker,SQL,Python,Java,Tableau,Git",5,0,Azure,0
+396,Frontend Developer,2,BCA,9.19,"SQL,CSS,TypeScript,Tableau,React,Django,JavaScript",6,1,AWS,1
+397,ML Engineer,3,MSc,6.33,"Java,HTML,CSS,Django",6,3,Databricks,0
+398,Data Analyst,7,MTech,8.29,"Python,REST API",6,3,Google Cloud,0
+399,Data Engineer,2,BCA,7.97,"Github,SQL,Python,CSS,Excel",6,0,Google Cloud,0
+400,Backend Developer,0,BTech,7.62,"Python,REST API",1,3,Databricks,0
+401,Frontend Developer,1,BTech,9.16,"React,CSS,Power BI,JavaScript",2,1,Azure,0
+402,Data Analyst,1,BTech,6.43,"Github,SQL,Power BI,Python,Tableau,Git,Excel,JavaScript",4,2,Google Cloud,1
+403,ML Engineer,3,MTech,9.12,"React,Machine Learning,Power BI",6,0,Databricks,0
+404,Data Analyst,5,MSc,8.05,"Python,Github,TypeScript,Java",0,1,Databricks,0
+405,Data Engineer,5,BSc,7.67,"Kafka,SQL,Spark,AWS",3,0,AWS,1
+406,ML Engineer,8,MSc,9.55,"Kafka,Pandas,Python,TensorFlow,CSS,Spark,Machine Learning",1,2,Azure,1
+407,ML Engineer,0,BSc,9.3,"TensorFlow,AWS,Power BI",6,3,Azure,0
+408,Frontend Developer,6,MSc,7.62,"HTML,CSS,TypeScript",0,1,AWS,0
+409,Data Engineer,7,BTech,8.55,"Kafka,AWS,Python,HTML,Spark,Excel",6,0,Azure,1
+410,Frontend Developer,6,MCA,7.64,"Python,HTML,Machine Learning,Excel,React,JavaScript",3,3,None,1
+411,Data Analyst,6,MCA,7.86,"SQL,Power BI,REST API,Tableau,Linux,Django",3,3,None,1
+412,Data Analyst,8,MCA,9.45,"Python,React,Spark,Power BI",3,1,AWS,0
+413,Backend Developer,0,MSc,7.15,"Numpy,Docker,Pandas,REST API,Python,Spark,Java,Django",1,2,Databricks,0
+414,Data Analyst,3,MTech,7.96,"SQL,Power BI,Python,Machine Learning,Tableau,Excel,React,C++",4,0,Google Cloud,1
+415,Data Engineer,6,BTech,9.0,"Java,SQL,Spark,C++",4,0,Azure,0
+416,Frontend Developer,7,BCA,6.17,"Python,CSS,Machine Learning,TypeScript,React,JavaScript",3,2,Databricks,1
+417,ML Engineer,3,MCA,9.66,C++,0,3,Databricks,0
+418,Data Analyst,4,BSc,8.76,Django,0,3,Azure,0
+419,Frontend Developer,7,MSc,7.15,"React,TypeScript,Power BI,JavaScript",3,1,None,0
+420,ML Engineer,2,MSc,8.95,"Numpy,TensorFlow,TypeScript,Git,Linux",6,2,AWS,0
+421,Frontend Developer,4,BSc,7.58,"SQL,Pandas,Power BI,TypeScript,Excel",0,2,AWS,0
+422,Data Engineer,6,BSc,7.73,"SQL,Spark",0,3,Azure,0
+423,Data Analyst,0,BTech,6.09,"Docker,Machine Learning,TypeScript,Tableau,Git,Excel",5,2,Google Cloud,0
+424,Data Analyst,2,BCA,7.23,"Python,SQL,Pandas",0,0,Azure,0
+425,Frontend Developer,1,MSc,8.57,"HTML,Pandas",5,2,Azure,0
+426,Frontend Developer,6,MSc,7.78,Pandas,2,2,Azure,0
+427,Data Analyst,8,MTech,7.76,"Power BI,Python,CSS,Excel,Linux,REST API,JavaScript",6,1,Google Cloud,1
+428,Frontend Developer,8,BTech,7.78,"TensorFlow,HTML,Power BI",6,3,Databricks,0
+429,Data Engineer,4,MTech,9.63,"Kafka,AWS,SQL,Python,Spark,Excel",6,1,Databricks,1
+430,Backend Developer,5,MCA,7.64,"Github,Docker,SQL,REST API,Python,Tableau,Django",2,1,Google Cloud,1
+431,Data Analyst,3,BCA,8.63,"SQL,Power BI,HTML,TypeScript,Tableau,Git,Excel",3,3,Databricks,1
+432,Backend Developer,8,BCA,9.63,"Docker,SQL,REST API,Python,Django",3,1,Google Cloud,1
+433,Data Engineer,7,BCA,7.31,"Kafka,SQL,AWS,Python,TensorFlow,Spark,Git,Excel",1,3,Google Cloud,1
+434,Backend Developer,7,BTech,6.58,"Numpy,Python,Machine Learning,Tableau,Excel",0,2,Databricks,0
+435,ML Engineer,0,MTech,7.86,"Numpy,TensorFlow,Docker,Pandas",4,3,Azure,0
+436,Backend Developer,7,BCA,9.26,"Docker,REST API",0,1,Databricks,0
+437,Data Analyst,4,BTech,9.02,"Python,Excel,SQL",2,3,None,1
+438,Frontend Developer,4,BTech,6.87,"React,HTML,CSS,Machine Learning,TypeScript,Tableau,Linux,JavaScript",6,1,None,1
+439,Data Analyst,2,BTech,8.38,"CSS,Django",1,1,Azure,0
+440,Backend Developer,5,BCA,7.59,"Python,Django,REST API",0,3,AWS,0
+441,ML Engineer,1,BTech,7.26,"AWS,Pandas,Python,TensorFlow,Git,React",4,3,Google Cloud,0
+442,Frontend Developer,2,MSc,9.63,React,3,3,Databricks,0
+443,ML Engineer,6,MSc,6.07,"Docker,TypeScript,JavaScript,Machine Learning",2,0,AWS,0
+444,Data Analyst,4,MCA,7.65,"SQL,Power BI,Python,Tableau,Excel,JavaScript",1,2,Google Cloud,1
+445,Data Analyst,4,BTech,9.42,"SQL,Python,CSS,Tableau,Excel,C++",1,2,Azure,1
+446,Data Engineer,4,MSc,8.31,"Kafka,SQL,AWS,Python,Spark,REST API",5,2,AWS,1
+447,Data Analyst,1,MCA,6.84,"Numpy,Power BI",1,2,Databricks,0
+448,Frontend Developer,3,BTech,7.49,"TensorFlow,HTML,TypeScript,Git,Excel,React,JavaScript",6,3,Databricks,1
+449,Data Engineer,5,MSc,9.41,"Kafka,SQL,Pandas,Python,Django",0,2,AWS,1
+450,Backend Developer,1,BTech,8.45,"Numpy,Kafka,Docker,AWS,REST API",6,3,None,0
+451,Frontend Developer,4,BCA,9.77,"Docker,TensorFlow,HTML,CSS,TypeScript,Excel,Django",3,0,AWS,0
+452,Frontend Developer,4,MTech,7.25,"Java,React,TypeScript,JavaScript",1,1,Databricks,0
+453,Backend Developer,2,MSc,6.98,"React,Machine Learning,Django,REST API",1,2,None,0
+454,Data Analyst,8,BCA,6.2,"Github,HTML,Excel,Machine Learning",4,0,Azure,0
+455,Data Analyst,6,MTech,9.46,"Python,Excel,Django,Tableau",4,1,None,1
+456,Data Engineer,5,BSc,7.84,"AWS,Tableau",2,2,None,0
+457,Data Analyst,6,MTech,8.71,"Excel,SQL,Tableau,Power BI",5,0,AWS,1
+458,Data Engineer,8,BTech,7.07,Kafka,5,2,Azure,0
+459,Data Analyst,7,BTech,6.03,"Python,Excel,SQL,Tableau",2,1,Databricks,1
+460,ML Engineer,3,MCA,9.43,"Python,HTML,Pandas",4,0,Google Cloud,0
+461,ML Engineer,5,BCA,7.29,"Numpy,Pandas,Python,TensorFlow,Machine Learning",6,2,Azure,1
+462,ML Engineer,6,BSc,7.33,"Pandas,Machine Learning",6,2,Google Cloud,0
+463,Data Analyst,6,BCA,6.83,"SQL,Power BI,Python,Spark,Machine Learning,Tableau,Excel,JavaScript",6,3,None,1
+464,ML Engineer,5,MSc,7.65,,4,0,None,0
+465,ML Engineer,7,MTech,8.54,"Numpy,Kafka,Power BI,Python,TensorFlow,Machine Learning,TypeScript,Git",3,3,AWS,1
+466,Frontend Developer,0,MTech,8.5,"Python,TensorFlow,HTML,CSS,Linux,TypeScript,Tableau,React,JavaScript",6,2,Azure,1
+467,Frontend Developer,0,MTech,8.75,Git,3,1,Azure,0
+468,ML Engineer,6,BSc,8.22,"Numpy,Pandas,Python,TensorFlow,Machine Learning,C++",0,0,Google Cloud,1
+469,Backend Developer,3,BTech,8.47,"Java,Docker,SQL,C++",5,1,Azure,0
+470,Frontend Developer,7,BSc,6.17,"CSS,HTML,TypeScript",0,0,None,0
+471,Data Analyst,7,BTech,7.58,"Python,Excel,Tableau,Power BI",3,3,None,1
+472,Frontend Developer,5,BSc,9.12,"AWS,C++,Power BI,HTML,TypeScript,Django,JavaScript",0,2,None,0
+473,Data Analyst,5,BCA,8.03,"Github,Power BI,Python,CSS,Tableau,Excel",6,2,None,1
+474,Data Analyst,5,MSc,7.69,"Java,Docker,Tableau",4,3,None,0
+475,Backend Developer,6,MCA,6.38,"React,SQL",1,1,AWS,0
+476,Data Engineer,3,BCA,7.53,"Kafka,AWS,SQL,Python,Spark,Machine Learning,Git,JavaScript",2,1,Google Cloud,1
+477,Data Analyst,8,BCA,7.5,"Docker,Pandas",0,3,None,0
+478,Backend Developer,6,MTech,8.22,"C++,REST API,Python,Machine Learning,Django,JavaScript",6,1,Azure,1
+479,Frontend Developer,5,MTech,6.88,"Github,REST API,JavaScript",2,2,Google Cloud,0
+480,Data Analyst,6,BCA,7.97,,0,1,None,0
+481,Frontend Developer,1,MCA,6.52,"C++,CSS,Machine Learning,TypeScript,Git,React,JavaScript",1,1,Databricks,0
+482,Frontend Developer,1,MTech,6.76,"Pandas,TensorFlow,HTML,CSS,Linux,Spark,TypeScript,React,JavaScript",4,3,Databricks,1
+483,Backend Developer,3,BCA,6.53,"Kafka,SQL,REST API,Python,TensorFlow,Django,C++",5,1,AWS,1
+484,Frontend Developer,6,MTech,9.58,"Github,Docker,TensorFlow,HTML,CSS,TypeScript,Excel,React,JavaScript",3,2,Google Cloud,1
+485,ML Engineer,5,BCA,6.14,"Numpy,Kafka,Pandas,Python,TensorFlow,CSS,Machine Learning,Java,Tableau",5,3,None,1
+486,ML Engineer,1,MCA,8.12,"Numpy,Github,AWS,Spark,Django",6,1,AWS,0
+487,Backend Developer,5,MTech,7.22,"Kafka,AWS,Power BI,Python,Spark,REST API",2,0,Google Cloud,0
+488,Frontend Developer,6,BSc,6.36,"React,TensorFlow,Linux",1,1,Google Cloud,0
+489,Data Analyst,3,BSc,7.99,"Python,Excel,SQL,Tableau",4,3,AWS,1
+490,Frontend Developer,4,MSc,8.34,"HTML,CSS,TypeScript,React,REST API,JavaScript",6,0,Google Cloud,1
+491,Data Engineer,6,BCA,8.62,"Kafka,AWS,SQL,Python,Spark,Java",6,3,Databricks,1
+492,Data Engineer,0,BSc,9.56,"SQL,AWS",2,2,AWS,0
+493,Backend Developer,0,MSc,6.46,"Docker,SQL,REST API,Python,TensorFlow,Linux,TypeScript,React,Django",6,3,AWS,1
+494,ML Engineer,2,MSc,7.49,"Numpy,Java,AWS",1,0,AWS,0
+495,ML Engineer,8,MTech,7.3,"Numpy,Pandas,Python,TensorFlow,Machine Learning,Django",3,0,AWS,1
+496,Data Engineer,8,MSc,6.71,"Python,REST API,C++",1,2,Google Cloud,0
+497,Frontend Developer,7,MSc,6.72,"Docker,CSS,TypeScript,React,JavaScript",4,0,Databricks,1
+498,Data Engineer,6,BSc,7.64,"Python,Excel,Spark",0,1,Azure,0
+499,Data Analyst,3,MCA,6.71,"TensorFlow,HTML",5,0,Google Cloud,0
+500,Backend Developer,4,BTech,7.32,"Python,Java,AWS,Spark",6,3,AWS,0
+501,Backend Developer,4,BCA,7.31,"Excel,Spark",4,0,AWS,0
+502,ML Engineer,3,MTech,9.4,"Numpy,TensorFlow",0,1,Databricks,0
+503,Frontend Developer,4,MSc,9.33,"Github,Kafka,SQL,HTML,CSS,TypeScript,React,Django,JavaScript",6,1,None,1
+504,Data Analyst,5,BCA,6.48,"Kafka,Excel,HTML",6,1,AWS,0
+505,Backend Developer,2,BCA,6.31,"Github,Docker,SQL,Python,REST API,C++",4,2,None,1
+506,Frontend Developer,1,MCA,6.67,"CSS,React,TypeScript,Django",1,3,Azure,0
+507,Data Engineer,5,BCA,6.19,"Kafka,AWS,Python,Spark,JavaScript",2,1,Databricks,1
+508,Frontend Developer,3,MTech,9.51,"CSS,TypeScript,JavaScript",6,1,AWS,1
+509,Backend Developer,2,BSc,6.61,Docker,3,2,AWS,0
+510,ML Engineer,0,BTech,7.02,"Numpy,Pandas,Power BI,Python,TensorFlow,React,C++",4,3,Databricks,1
+511,ML Engineer,2,MCA,7.65,"Numpy,Kafka,SQL,Pandas,Python",3,0,Google Cloud,0
+512,ML Engineer,5,MCA,9.66,Pandas,0,2,Google Cloud,0
+513,Data Analyst,5,BSc,8.88,"Kafka,Spark",5,0,Azure,0
+514,Frontend Developer,7,BCA,7.24,"HTML,CSS,TypeScript,React,JavaScript",6,1,Databricks,1
+515,Backend Developer,6,BCA,8.29,"Docker,SQL,AWS,Pandas,REST API,Python,HTML,Machine Learning,Django",3,3,Databricks,1
+516,Data Engineer,6,BTech,8.08,"Numpy,Kafka,Docker,SQL,AWS,Python,Spark,Excel,C++",3,3,None,1
+517,Data Engineer,3,MCA,7.22,"Kafka,AWS",1,2,AWS,0
+518,Frontend Developer,0,BCA,9.42,"HTML,TypeScript,JavaScript",2,3,AWS,0
+519,Frontend Developer,4,MTech,7.14,"CSS,Java,TypeScript,JavaScript",0,3,AWS,0
+520,ML Engineer,7,BTech,6.25,"TensorFlow,Pandas,Tableau,REST API",0,2,AWS,0
+521,Backend Developer,0,MCA,6.73,"Docker,SQL,REST API,Python,Django",0,0,AWS,1
+522,ML Engineer,6,MSc,7.28,"Numpy,Pandas,Python,TensorFlow,Machine Learning",4,1,Azure,1
+523,Data Analyst,3,MTech,6.39,"Python,SQL,Tableau,Power BI",3,2,Databricks,1
+524,Data Analyst,0,BSc,7.07,"JavaScript,Tableau,Power BI",6,0,Databricks,0
+525,Data Engineer,4,MCA,7.24,"Kafka,Docker,Python,Tableau,JavaScript",4,0,Google Cloud,0
+526,Frontend Developer,1,BSc,8.37,"HTML,CSS,TypeScript,React,JavaScript",4,0,None,1
+527,Data Analyst,6,MCA,7.52,"SQL,Power BI,TensorFlow,Linux,Excel,React,JavaScript",0,2,None,0
+528,Frontend Developer,8,MCA,6.37,"Power BI,TensorFlow,TypeScript,Tableau,REST API,JavaScript",5,0,Google Cloud,0
+529,Frontend Developer,2,MTech,9.29,"Github,CSS,SQL,Java",2,1,Google Cloud,0
+530,Frontend Developer,7,MCA,7.48,"CSS,React,REST API,JavaScript",6,3,AWS,1
+531,Data Analyst,2,BSc,7.88,"SQL,Pandas,Power BI,Python,Spark,TypeScript,Tableau,Excel,C++",5,0,Databricks,1
+532,Data Analyst,4,BSc,6.28,"Github,SQL,Power BI,Python,TensorFlow,REST API",0,0,Google Cloud,0
+533,Data Analyst,6,MTech,6.03,"SQL,Power BI,Python,Java,Tableau",6,3,Azure,1
+534,Data Analyst,1,BCA,8.85,"Python,Docker",5,0,Google Cloud,0
+535,Data Analyst,1,MCA,9.27,"SQL,Machine Learning,Tableau,Git,Excel",5,2,Google Cloud,1
+536,ML Engineer,3,MCA,6.66,"Numpy,TensorFlow,TypeScript,Power BI",1,0,Databricks,0
+537,ML Engineer,1,MTech,7.67,"Numpy,Github,Pandas,Python,Machine Learning",6,1,Azure,1
+538,ML Engineer,8,BCA,6.94,"Numpy,Pandas,Power BI,Python,REST API",6,3,Azure,1
+539,ML Engineer,0,BSc,8.57,"Numpy,Pandas,Python,TensorFlow,Machine Learning,React,REST API",3,0,Azure,1
+540,Frontend Developer,4,MSc,8.71,"HTML,CSS,Spark,TypeScript,Excel,React,JavaScript",6,3,Google Cloud,1
+541,Data Engineer,7,BCA,7.07,SQL,0,3,Databricks,0
+542,Data Analyst,0,MTech,9.24,"SQL,Power BI,Python,Excel,C++",5,0,None,1
+543,Frontend Developer,5,BSc,7.41,"Docker,AWS,Spark,JavaScript",1,1,Azure,0
+544,ML Engineer,5,BTech,6.33,"SQL,AWS,Python,TensorFlow,Machine Learning,Excel",5,2,AWS,0
+545,ML Engineer,3,BTech,9.1,"Numpy,AWS,Pandas,Machine Learning,Java,REST API,C++",5,1,Google Cloud,1
+546,Data Engineer,1,MCA,9.22,"Python,Kafka,SQL,Spark",6,3,None,1
+547,Backend Developer,0,BCA,7.81,"Docker,SQL,Pandas,Python,HTML,Machine Learning",2,0,AWS,0
+548,Data Engineer,2,BTech,7.5,"Kafka,Linux,Pandas,C++",1,1,Google Cloud,0
+549,Data Analyst,2,MSc,7.76,"Excel,Spark,Tableau",0,1,AWS,0
+550,Data Engineer,6,BTech,6.26,"Github,Spark,React,Django,C++",3,0,Databricks,0
+551,Data Engineer,8,MSc,7.21,"Kafka,TypeScript",5,1,Databricks,0
+552,Frontend Developer,0,BCA,7.2,"Java,HTML,CSS,TypeScript",2,0,Google Cloud,0
+553,Data Engineer,5,BCA,8.69,Kafka,2,1,Azure,0
+554,Data Analyst,8,MSc,7.87,,4,0,Azure,0
+555,Backend Developer,8,MSc,9.19,"Python,Docker,SQL,REST API",4,2,Databricks,1
+556,Backend Developer,4,BTech,6.08,"Docker,SQL,Machine Learning,Java,REST API",4,3,Google Cloud,0
+557,Backend Developer,5,BTech,7.17,"SQL,TypeScript",3,2,Databricks,0
+558,Data Engineer,2,MCA,8.09,"AWS,CSS,Machine Learning,Excel,REST API",4,2,Google Cloud,0
+559,Data Engineer,8,BSc,6.2,"SQL,AWS,Power BI,Spark,Java,React,C++",6,3,Google Cloud,1
+560,Data Analyst,2,MTech,7.39,"Python,TensorFlow,Docker,JavaScript",5,3,Google Cloud,0
+561,Data Analyst,8,BSc,6.69,TensorFlow,2,0,Azure,0
+562,Data Engineer,2,BCA,6.92,"Kafka,SQL,AWS,Pandas,Python,Spark,C++",2,1,Google Cloud,1
+563,Backend Developer,0,MTech,6.16,"Docker,SQL,Machine Learning,Tableau,Git,Linux",0,3,None,0
+564,Frontend Developer,4,MTech,7.0,"AWS,C++,HTML,CSS,Linux,React,REST API,JavaScript",5,0,None,1
+565,ML Engineer,1,MSc,6.79,"Python,Numpy",5,3,Azure,0
+566,Data Engineer,7,MSc,6.29,C++,0,3,Databricks,0
+567,Data Engineer,2,BSc,6.15,"Kafka,SQL,AWS,Pandas,Power BI,Python,Spark,TypeScript,Git",4,2,AWS,1
+568,Data Engineer,1,MSc,7.93,"Kafka,AWS,SQL,Python,Spark,Java,React,C++",6,3,AWS,1
+569,Data Engineer,6,MCA,9.69,"Python,AWS,Spark",3,2,Azure,1
+570,Data Engineer,0,BTech,8.05,"Kafka,AWS,SQL,Python,Spark",6,1,AWS,1
+571,ML Engineer,1,BCA,6.38,"Numpy,TensorFlow,Pandas,Python",4,0,AWS,0
+572,Backend Developer,5,BSc,8.78,"Docker,SQL,AWS,HTML,React",4,3,Google Cloud,0
+573,Frontend Developer,1,MTech,9.11,"Java,TypeScript,Excel,React,REST API",1,2,Azure,0
+574,Data Analyst,1,MTech,8.51,"Python,AWS,Tableau,Power BI",2,1,Azure,0
+575,ML Engineer,7,MSc,7.68,"Numpy,TensorFlow,React,Machine Learning",6,1,Azure,1
+576,Backend Developer,4,MSc,8.33,"Docker,SQL,REST API,Python,Tableau,Excel,Django",0,1,Azure,1
+577,ML Engineer,7,MSc,8.02,"Github,C++",2,1,AWS,0
+578,Frontend Developer,0,MTech,7.7,"TensorFlow,Docker,TypeScript,JavaScript",5,3,Google Cloud,0
+579,Data Analyst,8,MSc,7.21,"Python,Excel,Power BI",2,0,Databricks,0
+580,Data Analyst,2,BCA,8.89,"Numpy,Kafka,Django,Power BI",1,3,Databricks,0
+581,Frontend Developer,7,MTech,6.88,"Docker,AWS,HTML,TypeScript,Tableau,JavaScript",5,1,Databricks,0
+582,Data Analyst,7,BCA,8.74,"Python,Excel,Tableau,C++",2,2,AWS,1
+583,Data Analyst,3,BCA,6.39,"SQL,Power BI,Python,Tableau,Excel",0,1,AWS,1
+584,Backend Developer,8,BSc,7.33,"Numpy,Tableau",4,1,Databricks,0
+585,Frontend Developer,4,BTech,9.8,"SQL,Pandas,Power BI,HTML,CSS,Spark,TypeScript,React,JavaScript",5,3,Google Cloud,1
+586,Backend Developer,6,BSc,6.78,"Docker,REST API,Python,Linux,JavaScript,Django,C++",0,2,AWS,1
+587,ML Engineer,5,BSc,9.67,"Docker,SQL,TensorFlow,TypeScript,Tableau",4,1,Databricks,0
+588,Data Analyst,2,BCA,9.68,"Python,Excel,SQL,Power BI",3,3,Azure,1
+589,Data Analyst,4,BSc,8.78,"Python,SQL,Pandas",5,1,None,0
+590,Data Analyst,5,BSc,6.93,SQL,5,3,Databricks,0
+591,ML Engineer,1,MSc,6.08,"Numpy,Pandas,Python,TensorFlow,Machine Learning,JavaScript",3,2,AWS,1
+592,Data Analyst,6,BTech,8.07,"Git,Java",1,1,AWS,0
+593,Backend Developer,5,BTech,6.97,"Docker,SQL,AWS,REST API,Python,HTML,Tableau,Git,Django",4,1,Google Cloud,1
+594,Data Analyst,3,BSc,6.78,"Docker,SQL,Pandas,Power BI,Python,Tableau,Excel,JavaScript",0,1,Google Cloud,1
+595,Data Engineer,0,BCA,7.77,"Python,Linux,Power BI",3,1,Google Cloud,0
+596,Frontend Developer,5,MSc,6.1,"Power BI,HTML,CSS,Java,TypeScript,React,JavaScript",5,3,Google Cloud,1
+597,Backend Developer,5,MCA,9.15,"HTML,Excel,REST API,Machine Learning",6,3,Databricks,0
+598,Frontend Developer,6,BSc,6.03,"Pandas,HTML,CSS,Tableau,React",0,3,AWS,0
+599,Frontend Developer,2,BTech,8.88,"React,Kafka,CSS,Linux",3,0,AWS,0
+600,Frontend Developer,5,MCA,6.94,"Github,CSS,TypeScript,Git,React,REST API,JavaScript",1,2,AWS,1
+601,ML Engineer,4,MSc,6.92,"CSS,TypeScript,REST API",1,0,Google Cloud,0
+602,ML Engineer,4,BTech,8.56,"Numpy,HTML,Spark,Machine Learning,Java,TypeScript",0,1,Google Cloud,0
+603,Frontend Developer,8,BSc,6.92,"HTML,CSS,TypeScript,React,JavaScript",5,1,AWS,1
+604,Backend Developer,0,MSc,9.36,"Docker,HTML",4,1,Google Cloud,0
+605,Data Engineer,6,MTech,6.0,"Kafka,SQL,Python,Excel,JavaScript",4,3,None,1
+606,Frontend Developer,7,BSc,8.39,"Docker,SQL,HTML,CSS,React,REST API",6,1,Azure,1
+607,Backend Developer,0,MCA,6.68,"Python,Kafka,REST API,Github",3,1,AWS,0
+608,ML Engineer,3,MCA,6.27,"Numpy,Java,Django,JavaScript",3,2,Azure,0
+609,Data Engineer,5,BCA,7.99,"Numpy,Kafka,Docker,SQL,AWS,Python,TensorFlow,HTML,Spark",3,3,Databricks,1
+610,Data Analyst,7,BTech,8.96,"SQL,Power BI,Spark,Tableau,Excel,Linux,REST API",4,0,Databricks,1
+611,Frontend Developer,6,BCA,6.51,"React,Java,HTML,CSS",4,2,AWS,0
+612,Backend Developer,6,BSc,6.85,"Docker,SQL,REST API,Linux,Django",6,2,None,1
+613,Frontend Developer,1,MTech,6.53,"Numpy,Github,CSS,Spark,JavaScript,C++",1,2,Databricks,0
+614,Data Engineer,5,MTech,9.51,"Python,Java,TypeScript,REST API,JavaScript",4,0,None,0
+615,Data Analyst,7,BSc,8.83,"Numpy,SQL,AWS,Python,Tableau,Git,Excel,React",6,0,None,1
+616,Frontend Developer,0,MSc,9.15,"TensorFlow,HTML,Java,TypeScript,Git,React,JavaScript",1,3,AWS,1
+617,Data Analyst,6,BCA,7.8,"SQL,AWS,Power BI,Python,TensorFlow,Tableau,Excel,REST API,C++",5,2,Azure,1
+618,Data Analyst,8,BSc,9.21,"SQL,Machine Learning,Power BI",2,1,Google Cloud,0
+619,Frontend Developer,7,BSc,8.58,HTML,1,2,AWS,0
+620,Backend Developer,8,BCA,7.89,"SQL,Python,TypeScript,Linux,Django",5,0,Azure,1
+621,Frontend Developer,3,BCA,6.43,"CSS,TypeScript,Tableau,Excel,React,JavaScript",4,2,Azure,1
+622,Frontend Developer,7,MSc,8.45,"Java,TypeScript,Git,Linux,JavaScript",0,3,Azure,0
+623,ML Engineer,6,MTech,6.52,"Python,TensorFlow,Pandas,Machine Learning",4,2,AWS,1
+624,Data Analyst,0,BTech,6.01,"TensorFlow,Excel,Linux,Power BI",4,0,Google Cloud,0
+625,Frontend Developer,3,BSc,6.19,"Numpy,Pandas,Power BI,CSS,Machine Learning",0,0,Azure,0
+626,ML Engineer,5,MSc,8.3,"Kafka,Python,Machine Learning,TypeScript,JavaScript",6,3,Azure,1
+627,Frontend Developer,1,MCA,9.38,"React,HTML,CSS,JavaScript",1,2,Databricks,1
+628,Data Analyst,3,BCA,6.14,"Python,SQL,Linux",3,1,AWS,0
+629,Data Analyst,4,MTech,9.46,"AWS,Pandas,Power BI,Python,Tableau,Linux",2,0,Databricks,1
+630,Frontend Developer,1,BCA,8.48,"Docker,Pandas,CSS,TypeScript,JavaScript",0,3,None,0
+631,Frontend Developer,8,MSc,7.34,"Github,Excel,TypeScript",5,3,Databricks,0
+632,Data Engineer,6,BCA,6.37,"Python,CSS",5,1,Databricks,0
+633,ML Engineer,0,MSc,7.23,"TensorFlow,AWS,Pandas,C++",6,3,Google Cloud,0
+634,Frontend Developer,0,BCA,9.09,React,4,3,Databricks,0
+635,Data Engineer,0,MTech,7.79,"AWS,SQL,TypeScript,Spark",3,0,AWS,0
+636,Data Analyst,4,BSc,7.24,"Python,React,SQL,Power BI",5,3,Google Cloud,0
+637,Data Analyst,4,MTech,6.93,"Python,Excel,SQL,Spark",2,3,AWS,0
+638,Data Engineer,2,MTech,8.22,"AWS,SQL,Spark",3,3,None,0
+639,ML Engineer,0,MTech,9.46,"Pandas,TensorFlow,Machine Learning,Java,Tableau,REST API",1,0,Azure,0
+640,ML Engineer,2,MCA,6.67,,5,0,None,0
+641,Data Analyst,6,MSc,9.79,"Excel,SQL,Tableau",0,1,Google Cloud,1
+642,Backend Developer,1,BCA,9.01,"Docker,AWS,REST API,Python,Django",4,2,Azure,1
+643,ML Engineer,2,BCA,8.87,"Numpy,TensorFlow,React,Pandas",6,1,Google Cloud,1
+644,Data Analyst,3,BTech,8.93,"SQL,Power BI",2,2,Databricks,0
+645,Data Engineer,6,MTech,8.14,"Kafka,SQL,Spark",3,1,AWS,0
+646,Data Analyst,6,MCA,8.9,"Python,SQL",0,2,Databricks,0
+647,ML Engineer,7,MCA,9.29,"HTML,SQL,Pandas",2,2,Google Cloud,0
+648,Frontend Developer,7,BCA,7.07,"TensorFlow,HTML,CSS,Spark,Java,TypeScript,React,JavaScript",6,0,Google Cloud,1
+649,Frontend Developer,1,MSc,6.53,"Numpy,SQL,Python,HTML,TypeScript,React",2,3,Azure,0
+650,Data Engineer,7,MTech,8.99,"React,SQL,Spark,C++",1,1,None,0
+651,Frontend Developer,5,MTech,9.7,"Docker,Pandas,HTML,CSS,TypeScript,React,JavaScript",2,3,None,1
+652,Data Engineer,2,BTech,9.12,"Numpy,React,Git,Power BI",2,0,Google Cloud,0
+653,ML Engineer,1,MSc,7.37,"Numpy,Pandas,Python,TensorFlow,Spark,Machine Learning",0,3,Google Cloud,1
+654,ML Engineer,8,MTech,9.49,"Numpy,Docker,Django",5,2,Azure,0
+655,Data Engineer,0,MTech,9.79,"AWS,Spark,Machine Learning,Django,JavaScript",5,3,None,0
+656,Backend Developer,5,MTech,7.08,"Docker,SQL,Python,TensorFlow,Linux,REST API",5,3,AWS,1
+657,Data Engineer,7,MCA,7.95,"Kafka,AWS,SQL,Power BI,Python,Spark,Excel,React",0,1,None,1
+658,Backend Developer,3,BTech,6.19,"Kafka,Docker,Python,Machine Learning,REST API",1,0,Azure,0
+659,Data Engineer,0,MCA,7.5,"Kafka,SQL,AWS,Spark,Django",5,2,None,1
+660,Frontend Developer,6,BTech,8.57,"C++,HTML,CSS,TypeScript,Git,React,JavaScript",5,1,None,1
+661,Frontend Developer,1,MTech,8.44,"Tableau,Linux,Spark,JavaScript",2,0,None,0
+662,Data Analyst,6,BSc,8.45,"Github,TypeScript,Java,Spark",6,0,AWS,0
+663,Data Analyst,5,BSc,6.9,"Docker,SQL,Power BI,Python,Linux,Tableau,Excel,React",4,1,Azure,1
+664,Data Analyst,0,BCA,7.78,"SQL,Power BI,Python,Tableau,Excel",4,1,Google Cloud,1
+665,ML Engineer,6,BSc,8.06,"Numpy,Pandas,Machine Learning",6,1,Azure,1
+666,Backend Developer,8,MTech,6.57,"Excel,Docker,SQL",4,1,Databricks,0
+667,Frontend Developer,7,BTech,6.75,"React,TypeScript",2,0,Google Cloud,0
+668,Backend Developer,3,MSc,8.52,"Docker,AWS,SQL,Machine Learning,TypeScript",0,2,Google Cloud,0
+669,Data Engineer,8,MSc,8.5,"Python,Kafka,SQL,CSS",2,0,AWS,1
+670,Data Engineer,1,BTech,6.52,"Python,Kafka,AWS,SQL",5,2,None,0
+671,Data Analyst,6,BSc,7.47,Python,5,0,Databricks,0
+672,ML Engineer,5,MTech,9.54,"React,Django,REST API",4,2,Azure,0
+673,ML Engineer,5,BSc,9.17,"Kafka,AWS,REST API,JavaScript",6,1,AWS,0
+674,Data Analyst,5,BSc,9.46,"Python,SQL,Tableau,REST API",5,2,Databricks,1
+675,Data Engineer,6,BSc,6.38,"Kafka,SQL,AWS,Python,CSS,Spark,Excel,React,JavaScript",3,0,None,1
+676,Data Analyst,4,MSc,7.79,"Github,Python,Tableau,Linux,Django",0,2,Azure,0
+677,Frontend Developer,8,BSc,9.31,"HTML,CSS,SQL",3,1,Google Cloud,0
+678,Frontend Developer,1,MCA,8.76,"HTML,CSS,Spark,TypeScript,Git,React",6,3,Google Cloud,1
+679,ML Engineer,0,BSc,6.83,"Numpy,Git,Machine Learning",1,1,None,0
+680,Frontend Developer,0,MTech,8.6,"TensorFlow,CSS,TypeScript,Tableau,JavaScript",4,3,Azure,1
+681,Data Analyst,6,BTech,6.64,"Python,SQL",5,2,Databricks,0
+682,Frontend Developer,4,BTech,8.37,"React,CSS,TypeScript,JavaScript",1,1,Google Cloud,1
+683,Frontend Developer,7,BSc,8.36,"React,HTML,CSS,Tableau",6,0,None,1
+684,Frontend Developer,5,BCA,6.09,"HTML,TypeScript",5,1,AWS,0
+685,Data Engineer,7,MTech,8.22,"Kafka,SQL,AWS,Power BI,Python,Spark,Excel,Django,JavaScript",2,2,Azure,1
+686,Data Engineer,8,BCA,9.1,"SQL,TypeScript,Spark,AWS",2,2,AWS,1
+687,Data Engineer,4,MSc,7.01,AWS,6,2,Google Cloud,0
+688,Data Engineer,6,BTech,8.5,"Python,Spark",3,0,Databricks,0
+689,ML Engineer,2,BTech,6.75,"Numpy,Pandas,Python,TensorFlow,Machine Learning",2,2,None,1
+690,ML Engineer,0,BSc,6.7,"Python,TensorFlow,Pandas,Machine Learning",2,1,AWS,0
+691,Backend Developer,3,BSc,7.68,"Numpy,Docker,SQL,REST API,Python,Excel,Django,JavaScript",2,2,None,1
+692,Data Engineer,1,BSc,9.69,"Kafka,AWS,SQL,Python,Spark,REST API,JavaScript",3,2,Google Cloud,1
+693,ML Engineer,1,BCA,9.57,"TensorFlow,Machine Learning",6,2,Azure,0
+694,Frontend Developer,3,MSc,7.83,"TensorFlow,HTML,Java,TypeScript,Git,JavaScript",4,0,Azure,0
+695,Backend Developer,0,BSc,8.66,"Python,SQL,Django,REST API",0,0,AWS,0
+696,Data Analyst,3,BTech,9.65,"JavaScript,REST API,Tableau,Power BI",5,2,Databricks,0
+697,Data Analyst,4,MSc,6.5,"Excel,C++,Tableau,Power BI",3,3,None,0
+698,ML Engineer,0,BTech,9.47,"Kafka,AWS,Python,CSS,Machine Learning",4,3,Google Cloud,0
+699,Backend Developer,3,BTech,7.84,"TensorFlow,React",6,1,Google Cloud,0
+700,Data Engineer,4,MTech,7.27,"Python,SQL,Pandas",5,2,Databricks,0
+701,Data Analyst,6,BSc,8.53,"Docker,SQL,Power BI,Spark,Machine Learning",3,3,None,0
+702,Frontend Developer,1,BSc,9.23,"React,CSS,TypeScript,JavaScript",0,3,AWS,1
+703,Backend Developer,8,BTech,7.95,TensorFlow,4,2,Azure,0
+704,Data Engineer,5,MSc,6.57,"Kafka,SQL,Python,CSS,Spark",4,3,AWS,1
+705,Data Analyst,3,MSc,8.75,"Excel,AWS",0,3,Azure,0
+706,Backend Developer,4,MSc,8.43,"Docker,AWS,SQL,REST API,Machine Learning,Django",3,0,None,1
+707,Backend Developer,1,MTech,8.78,"SQL,AWS,REST API,Python,CSS,JavaScript,Django,C++",0,2,AWS,1
+708,Data Engineer,7,BTech,8.35,TypeScript,3,1,None,0
+709,Data Engineer,6,MSc,7.29,AWS,3,0,Azure,0
+710,Data Engineer,4,BTech,6.4,"Kafka,AWS,Spark",0,1,None,0
+711,Frontend Developer,6,BCA,6.05,"Github,TensorFlow,HTML,Java,React,JavaScript",4,2,None,0
+712,ML Engineer,7,BTech,8.3,"Numpy,Github,SQL,TensorFlow,Machine Learning,TypeScript",0,1,None,0
+713,ML Engineer,6,BTech,8.92,"Docker,Pandas,Power BI,Python,TensorFlow,Machine Learning,Git,C++",5,3,AWS,1
+714,Backend Developer,1,BSc,7.18,REST API,2,2,Google Cloud,0
+715,Frontend Developer,7,MTech,9.18,"Git,TensorFlow,CSS",0,0,Databricks,0
+716,Data Engineer,8,MCA,7.82,"SQL,C++",4,0,Databricks,0
+717,Data Engineer,0,BTech,7.04,"Kafka,AWS,SQL,Spark,Machine Learning",5,3,Google Cloud,0
+718,Data Engineer,0,BTech,6.36,"Python,TensorFlow,Machine Learning",3,3,Databricks,0
+719,Data Analyst,1,BTech,8.54,"Python,TensorFlow,CSS,Tableau",1,3,Azure,0
+720,Frontend Developer,8,BCA,7.5,"Numpy,Docker,HTML,CSS,Linux,TypeScript,React",1,3,Databricks,1
+721,Data Analyst,5,BCA,9.23,"Git,Excel,Linux,Power BI",2,3,None,0
+722,Data Analyst,4,MSc,6.38,"Github,Kafka,SQL,Power BI,Python,Spark,Tableau,Linux",2,0,AWS,1
+723,Backend Developer,8,MCA,7.59,"Docker,SQL,TypeScript,React,REST API,C++",3,0,AWS,0
+724,ML Engineer,5,MCA,6.26,"Numpy,Github,Kafka,Power BI,Python",0,2,Google Cloud,0
+725,Backend Developer,1,MSc,7.53,"Docker,SQL,Python,Linux,Django",0,2,None,0
+726,Backend Developer,7,BSc,9.65,"Docker,SQL,AWS,REST API,Django,C++",4,1,Google Cloud,1
+727,Data Engineer,8,BTech,7.82,SQL,2,1,AWS,0
+728,Data Engineer,1,MSc,6.05,"Python,Kafka,SQL,Spark",3,3,Google Cloud,0
+729,Data Analyst,1,MTech,7.95,"Python,Excel,SQL",2,1,Azure,0
+730,Data Engineer,4,BSc,8.6,"Kafka,AWS,SQL,Python,Spark,Git,JavaScript",3,0,None,1
+731,Backend Developer,5,BCA,6.22,"Docker,TypeScript,Django,REST API",3,3,Azure,1
+732,ML Engineer,3,MSc,6.96,"Numpy,TensorFlow,Python,Github",0,3,None,0
+733,Data Analyst,7,MCA,8.94,"Github,Docker,SQL,Power BI,Python,CSS,Tableau,Excel",2,2,Databricks,1
+734,Backend Developer,2,BSc,8.64,"Kafka,Docker,SQL,REST API,Python,HTML,Spark,TypeScript,Django",6,2,AWS,1
+735,ML Engineer,6,MSc,7.11,"Numpy,Python",1,0,None,0
+736,Backend Developer,8,MTech,6.36,"Python,Docker,REST API",6,2,Databricks,1
+737,Backend Developer,0,BSc,8.89,"REST API,TensorFlow,HTML,Git,Django",4,1,Azure,0
+738,Frontend Developer,8,BCA,7.79,"Pandas,C++,HTML,CSS,Machine Learning,TypeScript,Tableau,React,JavaScript",1,1,AWS,1
+739,Backend Developer,0,BTech,6.4,"Python,Excel,SQL,CSS",5,0,None,0
+740,ML Engineer,3,MCA,8.37,"Github,HTML,SQL,C++",1,2,Google Cloud,0
+741,ML Engineer,2,MSc,7.9,"Numpy,AWS,Pandas",6,2,Azure,0
+742,Backend Developer,5,BTech,6.24,"Kafka,Github",0,1,None,0
+743,Data Engineer,0,MTech,6.78,"Python,Kafka,SQL,JavaScript",3,0,Databricks,0
+744,Data Engineer,1,BTech,6.32,"Python,Kafka",4,1,None,0
+745,ML Engineer,1,MCA,9.36,"Numpy,Pandas,Python,TensorFlow,React,Machine Learning,Linux,REST API",0,3,Azure,1
+746,Backend Developer,7,MSc,6.37,"Docker,REST API,Python,Git,Django",5,1,AWS,1
+747,Frontend Developer,6,MSc,8.14,"Python,HTML,TypeScript,React,JavaScript",1,3,Databricks,1
+748,Data Engineer,0,MSc,8.6,Spark,5,1,Google Cloud,0
+749,Data Engineer,1,BSc,7.75,Git,6,1,Databricks,0
+750,Data Analyst,6,MCA,7.2,"Kafka,Github,HTML,CSS,Excel",6,3,AWS,0
+751,Frontend Developer,3,MSc,9.4,"Kafka,AWS,Python,HTML,CSS,TypeScript,React,JavaScript",3,0,Azure,1
+752,Frontend Developer,7,BTech,7.77,"REST API,Tableau",2,1,Azure,0
+753,ML Engineer,1,MSc,7.3,"Python,TensorFlow,Pandas,JavaScript",2,3,Google Cloud,0
+754,Data Engineer,4,MCA,6.39,"Python,TensorFlow",4,2,None,0
+755,Data Engineer,2,BSc,7.06,"Docker,AWS,SQL,Spark,Machine Learning",0,3,Google Cloud,0
+756,Data Analyst,2,MSc,8.39,"TensorFlow,Excel,React,Power BI",4,0,Azure,0
+757,Backend Developer,0,MCA,6.43,"AWS,TensorFlow,CSS,Django,JavaScript",6,0,Azure,0
+758,Data Engineer,6,MTech,6.39,"Kafka,Docker,SQL,AWS,C++,TensorFlow,Spark,JavaScript",3,2,None,1
+759,ML Engineer,6,BTech,6.21,"Github,AWS,Pandas,SQL,HTML,Machine Learning",0,0,Azure,0
+760,ML Engineer,0,MSc,8.19,"Kafka,Pandas,TensorFlow,Tableau,Excel,C++",6,1,Databricks,0
+761,Data Analyst,6,BTech,7.44,"SQL,Power BI,Python,Tableau,Excel",1,0,AWS,1
+762,Frontend Developer,6,MTech,8.88,"HTML,TypeScript,Tableau,React,JavaScript,C++",0,3,Azure,1
+763,Data Analyst,6,BTech,7.1,"Python,Excel,SQL",5,2,AWS,0
+764,Data Engineer,3,BSc,6.87,"Git,Kafka,AWS,REST API",4,0,Databricks,0
+765,Data Engineer,0,BCA,7.56,"React,Spark,JavaScript",0,0,AWS,0
+766,Data Engineer,5,BCA,6.78,"Kafka,Docker,AWS,Python,Spark,Django",6,3,AWS,1
+767,Data Analyst,2,BSc,7.16,"SQL,Power BI,Python,CSS,Java,TypeScript,Tableau,Excel",4,0,AWS,1
+768,Backend Developer,1,MSc,6.41,"Docker,SQL,CSS,Tableau,Django",6,1,None,0
+769,Backend Developer,3,MCA,7.84,"Docker,SQL,Pandas,REST API,Python,Excel,JavaScript,Django,C++",0,0,None,1
+770,ML Engineer,4,BSc,6.03,"Kafka,HTML,SQL,Django",5,3,Google Cloud,0
+771,Data Analyst,1,BTech,6.19,"Python,Power BI",1,2,Databricks,0
+772,ML Engineer,2,MCA,6.05,"React,SQL,Django,C++",6,2,None,0
+773,Backend Developer,0,BSc,6.89,"Github,SQL,REST API,Python,Power BI,Spark,Java,Django",4,2,Azure,0
+774,Frontend Developer,0,BSc,9.6,"CSS,REST API,Power BI",4,1,Google Cloud,0
+775,Data Analyst,6,BCA,9.27,"Python,Tableau,Power BI",2,2,Google Cloud,0
+776,Frontend Developer,2,BCA,6.75,"AWS,HTML,CSS,Linux,Java,React",5,0,None,0
+777,Data Engineer,7,BTech,6.03,"Kafka,AWS,SQL,Pandas,Power BI,Java,TypeScript",3,0,None,0
+778,Frontend Developer,1,MCA,9.35,"CSS,Java,TypeScript,JavaScript",3,0,AWS,0
+779,Data Engineer,4,BSc,8.2,"Kafka,SQL,Spark,Tableau",4,2,AWS,1
+780,Backend Developer,2,BSc,8.81,"Kafka,Docker,TypeScript,Machine Learning",3,2,Azure,0
+781,Backend Developer,5,BCA,9.59,"Numpy,Docker,Power BI,Python,REST API,Django",3,1,Google Cloud,1
+782,Data Analyst,0,MSc,7.06,"Docker,Power BI,Python,CSS,Tableau,Excel",0,0,Azure,0
+783,Data Analyst,5,BCA,8.07,"SQL,Power BI,Python,HTML,Spark,Machine Learning,Excel,C++",4,0,Azure,1
+784,ML Engineer,3,MCA,9.56,"Numpy,Github,AWS,Pandas,Power BI,Python,TensorFlow,Django",4,2,Google Cloud,1
+785,Frontend Developer,3,MTech,8.74,"HTML,CSS,Machine Learning",4,3,None,0
+786,ML Engineer,2,MSc,7.74,"Python,TensorFlow,Pandas,Machine Learning",1,1,Databricks,1
+787,Data Engineer,2,BTech,9.62,"Kafka,AWS,SQL,Python,CSS,Spark,Linux",2,2,Databricks,1
+788,Data Engineer,7,BCA,9.02,"Github,Python,HTML,Django,JavaScript",6,2,AWS,0
+789,ML Engineer,5,MTech,8.85,"Pandas,Tableau",5,1,AWS,0
+790,Frontend Developer,3,BCA,7.07,"SQL,TensorFlow,HTML,CSS,TypeScript,React",6,1,None,1
+791,Data Analyst,6,MCA,6.1,"Excel,SQL,Tableau,Power BI",1,3,None,1
+792,Data Engineer,4,BCA,8.11,"Numpy,Kafka,AWS,Spark,Tableau",1,3,AWS,0
+793,Data Engineer,3,MCA,6.77,"SQL,Spark",0,0,AWS,0
+794,ML Engineer,8,BCA,6.67,Numpy,0,2,Azure,0
+795,Data Engineer,5,MTech,6.24,"Kafka,AWS,Python,HTML,Java",1,2,Databricks,0
+796,Data Analyst,2,BSc,8.58,SQL,4,0,Databricks,0
+797,Data Analyst,3,BSc,7.26,"React,Excel,SQL,Power BI",1,3,Google Cloud,0
+798,ML Engineer,2,MTech,8.36,"Numpy,Docker,Pandas,Python,TensorFlow,React",6,0,Databricks,1
+799,Data Analyst,8,BTech,7.88,"SQL,Power BI,Python,CSS,Java,Tableau,Excel",3,1,AWS,1
+800,Backend Developer,1,MTech,7.3,"Docker,SQL,REST API,Python,Spark,TypeScript,Django",3,3,None,1
+801,ML Engineer,7,BTech,9.14,"Numpy,Github,Pandas,Python,HTML,Machine Learning,Java",6,3,Databricks,1
+802,Backend Developer,0,BTech,8.74,"HTML,REST API,JavaScript",3,0,AWS,0
+803,Data Analyst,4,BSc,8.33,,4,1,Google Cloud,0
+804,Backend Developer,7,BSc,6.1,"Docker,SQL,Pandas,REST API,Python,Git,Excel,Linux,Django",4,1,Databricks,1
+805,Frontend Developer,1,MSc,7.0,"Kafka,Github,HTML,CSS,TypeScript,React,REST API,JavaScript",0,0,Google Cloud,0
+806,Data Engineer,2,MTech,8.72,"Kafka,AWS,Python,Spark,Django",1,0,AWS,1
+807,Data Engineer,0,MSc,8.18,"Kafka,SQL",6,3,Azure,0
+808,Frontend Developer,8,MCA,7.49,"CSS,Spark",2,1,Azure,0
+809,Backend Developer,4,MSc,6.54,,0,3,None,0
+810,Backend Developer,1,MSc,9.55,"Python,Kafka,TypeScript,Git",1,2,Azure,0
+811,Backend Developer,2,MTech,9.55,"Numpy,Docker,SQL,TensorFlow,JavaScript",2,2,Databricks,0
+812,Data Analyst,7,MTech,6.89,"Python,Java,JavaScript,Power BI",4,2,None,0
+813,Data Engineer,0,BTech,6.11,Kafka,2,1,Google Cloud,0
+814,Data Engineer,1,BSc,7.82,"Python,Kafka,Spark",3,0,Google Cloud,0
+815,Backend Developer,1,BCA,6.5,"Docker,Power BI,TypeScript,Tableau,Django",5,2,Databricks,0
+816,Data Engineer,5,BSc,6.88,"Linux,AWS",6,3,AWS,0
+817,Frontend Developer,8,MCA,7.45,Excel,0,0,Databricks,0
+818,Data Analyst,4,BCA,9.27,"React,Tableau,AWS",4,1,Databricks,0
+819,ML Engineer,6,MSc,9.12,"Python,Excel,Pandas,Machine Learning",1,2,None,1
+820,Frontend Developer,1,MSc,8.76,"HTML,CSS",5,0,Azure,0
+821,Backend Developer,7,MSc,9.76,"AWS,Power BI,Python,Git,Django",2,3,Azure,0
+822,ML Engineer,4,MTech,7.47,"Numpy,Python,TensorFlow,Machine Learning,C++",1,3,None,1
+823,Data Engineer,6,MCA,6.22,,6,1,None,0
+824,Frontend Developer,7,MTech,7.09,"Python,HTML,CSS,TypeScript,Git,React,JavaScript",0,0,AWS,1
+825,Data Analyst,7,MCA,6.63,"Python,Excel,Machine Learning,Power BI",0,2,AWS,0
+826,Data Engineer,3,MTech,9.42,"Kafka,SQL,AWS,Python,CSS,Spark,Tableau,Linux",1,0,Azure,1
+827,Data Analyst,4,MSc,9.67,"Python,TensorFlow,AWS",2,2,None,0
+828,Data Engineer,4,MTech,9.69,"Python,Kafka,Excel,REST API",0,0,Databricks,0
+829,Data Analyst,6,BSc,7.86,"SQL,REST API,Python,Tableau,Git,Django",1,0,Databricks,0
+830,Data Analyst,8,MCA,9.63,"Python,Excel,SQL,Tableau",0,3,None,1
+831,Data Analyst,2,MCA,8.24,"Numpy,JavaScript",6,1,None,0
+832,ML Engineer,4,BCA,8.12,"Python,Spark",6,0,Azure,0
+833,Data Engineer,6,MTech,8.05,"Kafka,TypeScript,Spark",2,1,None,0
+834,ML Engineer,0,BSc,8.89,"HTML,Power BI,JavaScript,Machine Learning",6,3,Databricks,0
+835,Data Engineer,8,MTech,6.27,C++,5,1,None,0
+836,Backend Developer,1,MCA,9.75,"Python,Docker,SQL,REST API",2,3,Azure,1
+837,Backend Developer,5,MCA,8.15,"Numpy,Docker,SQL,AWS,REST API,Python,Django,JavaScript",1,2,Azure,1
+838,Frontend Developer,7,MCA,8.83,"Github,HTML,Java,TypeScript,JavaScript",1,2,None,1
+839,ML Engineer,7,BTech,7.68,"Numpy,Excel,C++",1,0,AWS,0
+840,Data Engineer,8,BTech,7.44,"Kafka,AWS,SQL,TensorFlow,Spark,Excel",3,2,Azure,1
+841,Backend Developer,8,BTech,6.34,TypeScript,1,1,Databricks,0
+842,Data Engineer,4,BTech,9.05,"AWS,Pandas,SQL,TensorFlow,Spark,Java",5,0,None,1
+843,Data Engineer,8,BSc,9.44,Spark,0,3,Azure,0
+844,Backend Developer,8,BTech,8.94,"Docker,SQL,Django,JavaScript",5,1,AWS,1
+845,ML Engineer,0,BTech,9.01,"Python,TensorFlow,Numpy,Pandas",1,2,AWS,0
+846,Data Analyst,1,MCA,6.98,"SQL,REST API,Tableau,Excel,Django",4,3,Databricks,0
+847,ML Engineer,1,BSc,9.0,"Python,TensorFlow,AWS",3,2,Databricks,0
+848,Data Engineer,6,BSc,9.64,"Kafka,SQL,AWS,Power BI,Python,CSS,Spark,TypeScript,Excel",4,3,None,1
+849,ML Engineer,2,MTech,9.15,"Numpy,Python,JavaScript",0,0,AWS,0
+850,Frontend Developer,0,BCA,7.8,JavaScript,0,1,Azure,0
+851,Data Engineer,6,BCA,6.38,"Kafka,SQL,Python,TensorFlow,Spark",4,3,AWS,1
+852,Frontend Developer,5,BSc,6.52,JavaScript,2,1,None,0
+853,ML Engineer,3,BTech,8.76,"SQL,JavaScript",3,0,Azure,0
+854,Backend Developer,6,BCA,6.53,"Docker,SQL,Python,Git,Linux,Django",2,2,AWS,1
+855,Frontend Developer,3,MTech,9.34,"Pandas,TensorFlow,HTML,React,Django,C++",1,2,AWS,0
+856,Backend Developer,3,BSc,7.09,"React,SQL,Linux",3,1,Databricks,0
+857,Backend Developer,3,BCA,7.9,"Python,Machine Learning",5,3,None,0
+858,Frontend Developer,5,MCA,9.57,"HTML,CSS,TypeScript,React,JavaScript",6,1,Databricks,1
+859,Backend Developer,5,BSc,8.4,"Kafka,SQL,AWS,Python,CSS",4,0,Google Cloud,0
+860,ML Engineer,8,BSc,9.29,"Numpy,Pandas",6,2,None,0
+861,ML Engineer,4,MTech,7.06,"Python,TypeScript,JavaScript",1,0,Databricks,0
+862,Data Engineer,3,MSc,7.28,"AWS,Python,Spark,Machine Learning,Tableau,Excel",6,3,Databricks,0
+863,Backend Developer,3,BTech,7.52,"Github,Docker",1,3,Google Cloud,0
+864,Data Engineer,7,MSc,8.01,AWS,3,3,Azure,0
+865,Backend Developer,8,MTech,6.25,"Docker,SQL,C++",4,0,AWS,0
+866,Frontend Developer,8,BTech,8.16,"CSS,Github,TypeScript",1,1,AWS,0
+867,ML Engineer,7,BCA,8.61,"Numpy,Power BI,TensorFlow,Machine Learning,React",2,1,Databricks,1
+868,Frontend Developer,5,MTech,8.11,"Power BI,Python,HTML,CSS,Linux,TypeScript,React,JavaScript",1,3,Google Cloud,1
+869,Data Analyst,7,MTech,8.37,,6,1,None,0
+870,ML Engineer,7,MTech,8.13,"Github,Pandas,TensorFlow,Tableau,Excel,JavaScript",5,3,Azure,1
+871,Data Analyst,8,MSc,8.05,"SQL,Pandas,Power BI,Python,TypeScript,Tableau,Excel,REST API,C++",3,2,Google Cloud,1
+872,Frontend Developer,7,MSc,8.7,"AWS,C++",3,2,Google Cloud,0
+873,Data Engineer,3,MTech,8.9,"Github,AWS,TypeScript,REST API",2,1,None,0
+874,Frontend Developer,4,MTech,8.99,CSS,3,1,AWS,0
+875,Data Analyst,3,BSc,8.88,"Excel,SQL,Tableau,Power BI",2,0,None,0
+876,Backend Developer,3,MTech,6.67,"Python,SQL,REST API",6,0,Databricks,0
+877,ML Engineer,7,MSc,6.87,"Python,Numpy,AWS,Machine Learning",2,0,Google Cloud,0
+878,Backend Developer,6,MTech,7.99,"Docker,SQL,Python,CSS,Spark,TypeScript,Git,Django",3,2,Azure,1
+879,Data Engineer,3,MTech,7.56,"Kafka,AWS,SQL,Python,TensorFlow,Django",5,2,None,1
+880,Data Analyst,0,MSc,7.99,"Docker,SQL,Power BI,Python,CSS,Tableau,Excel",2,1,Azure,1
+881,Frontend Developer,1,MTech,9.36,"TensorFlow,Kafka",0,3,AWS,0
+882,Data Engineer,7,BSc,9.48,Git,6,3,Databricks,0
+883,Backend Developer,8,BCA,6.1,"Numpy,Kafka,SQL,Python,TypeScript,REST API",3,1,AWS,0
+884,Frontend Developer,1,BTech,9.76,CSS,1,1,AWS,0
+885,Backend Developer,7,BTech,9.58,"Pandas,REST API,Python,HTML,CSS,React,Django",4,2,Google Cloud,1
+886,Frontend Developer,4,MTech,7.31,"SQL,HTML,CSS,Java,JavaScript",4,2,Google Cloud,0
+887,Frontend Developer,2,BCA,7.47,"HTML,Spark,TypeScript,React,Django,JavaScript",4,2,Azure,1
+888,Data Analyst,2,MTech,6.11,Tableau,6,1,None,0
+889,ML Engineer,5,MCA,8.35,"Numpy,Pandas,Power BI,Python,TensorFlow,HTML,Machine Learning,Django,REST API",4,0,Azure,1
+890,Backend Developer,3,BSc,7.57,"Docker,SQL,AWS,REST API,Python,Django",2,3,Azure,1
+891,Data Analyst,8,BSc,8.47,"SQL,Power BI,Python,TensorFlow,HTML,Tableau,Excel",6,0,Google Cloud,1
+892,Frontend Developer,2,MCA,6.02,"Power BI,HTML,CSS,Java,TypeScript,React,Django,JavaScript",1,1,Databricks,1
+893,Data Engineer,3,MCA,7.97,,0,2,None,0
+894,Data Engineer,2,MTech,7.85,"CSS,C++",2,0,None,0
+895,Frontend Developer,1,MCA,6.2,"Power BI,HTML,CSS,TypeScript,Linux,JavaScript",6,2,Azure,1
+896,Data Engineer,0,BCA,9.16,"AWS,SQL,Spark,Tableau,Django",3,0,None,0
+897,ML Engineer,5,BSc,7.27,"Numpy,Pandas,Python,TensorFlow,Linux,Machine Learning,Git,React,JavaScript",4,2,None,1
+898,Data Analyst,4,MSc,9.64,"TensorFlow,TypeScript,SQL,Power BI",2,0,None,0
+899,Frontend Developer,4,BSc,8.9,"CSS,HTML,React",6,1,Google Cloud,1
+900,Frontend Developer,2,MSc,9.52,,1,0,Azure,0
+901,Data Engineer,0,MCA,9.64,,5,1,Google Cloud,0
+902,Data Analyst,3,BSc,7.54,"Excel,SQL,Power BI",5,0,AWS,0
+903,Data Analyst,2,BTech,8.63,"Python,SQL,Power BI",3,2,Azure,0
+904,Data Engineer,4,BTech,7.43,,2,0,Databricks,0
+905,Frontend Developer,4,BSc,7.93,"SQL,Pandas,Java,TypeScript,React",6,3,Google Cloud,0
+906,Data Engineer,3,MTech,7.91,Git,1,1,Azure,0
+907,Data Engineer,6,MTech,8.88,"React,Tableau",1,2,Azure,0
+908,ML Engineer,8,BCA,6.8,"Numpy,Docker,Pandas,Python,TensorFlow,Machine Learning,C++",4,2,AWS,1
+909,Backend Developer,6,BSc,8.32,HTML,2,0,AWS,0
+910,ML Engineer,6,BSc,7.4,"Numpy,Kafka,Docker,Pandas,Python,Machine Learning",6,0,AWS,1
+911,Frontend Developer,0,BTech,8.68,"TensorFlow,HTML,Java,React,REST API,JavaScript",2,0,Databricks,0
+912,Data Engineer,5,BTech,6.17,"SQL,AWS",3,1,None,0
+913,Data Analyst,4,MTech,7.79,"Kafka,SQL,Power BI,Python,Tableau,Excel",1,3,AWS,1
+914,Data Engineer,6,BCA,8.83,"Kafka,AWS,SQL,Python,Spark",6,3,Azure,1
+915,Backend Developer,4,MTech,6.79,"Docker,Python,TypeScript,React,REST API",5,3,Databricks,1
+916,ML Engineer,6,BCA,6.86,Machine Learning,5,1,Google Cloud,0
+917,ML Engineer,8,MSc,7.4,"Numpy,Pandas,TensorFlow,HTML,Spark,Machine Learning",5,0,None,1
+918,Backend Developer,2,MSc,6.05,"Docker,SQL,REST API,Python,HTML,CSS,Django",0,3,Google Cloud,1
+919,Data Engineer,8,MTech,8.44,"Kafka,SQL,AWS,Python,Spark,C++",6,0,Google Cloud,1
+920,Data Analyst,1,MSc,7.83,"Java,Django,Tableau",0,0,Google Cloud,0
+921,Frontend Developer,0,BTech,8.73,"Docker,Python,HTML,CSS,TypeScript,React,JavaScript",4,2,Databricks,1
+922,ML Engineer,8,MCA,7.88,"Numpy,Docker,AWS,Pandas,Python,TensorFlow,Machine Learning,Tableau,React",1,3,Google Cloud,1
+923,Data Engineer,5,BCA,8.54,"Numpy,Docker,SQL,Python,Spark,Git,C++",3,0,Google Cloud,1
+924,Data Engineer,0,BTech,7.83,"Kafka,SQL,Python,Spark,React",4,2,None,0
+925,Backend Developer,2,BSc,9.41,"Docker,SQL,REST API,Python,Spark,React,Django",5,1,AWS,1
+926,Backend Developer,2,BSc,6.83,"Docker,SQL,REST API,Python,Django",2,1,Databricks,1
+927,ML Engineer,5,BCA,8.14,"Numpy,Pandas,Python,TensorFlow,Machine Learning",2,3,None,1
+928,Data Analyst,3,BCA,6.79,"Github,Excel,Power BI",2,2,None,0
+929,ML Engineer,4,MTech,8.31,"Pandas,Python,CSS,Git,Django,JavaScript",6,2,Google Cloud,0
+930,Data Engineer,6,MCA,9.16,"Numpy,Kafka,AWS,SQL,Spark,JavaScript",5,2,Databricks,1
+931,Backend Developer,8,BCA,6.11,,3,2,AWS,0
+932,Backend Developer,8,MTech,9.29,"Docker,SQL,REST API,Python,TensorFlow,Excel,Django",1,0,None,1
+933,Backend Developer,2,MTech,9.08,"Docker,SQL,REST API,Python,Spark,TypeScript,Django",4,0,Azure,1
+934,Frontend Developer,3,MTech,7.04,"HTML,CSS,TypeScript,Git,JavaScript",0,3,Databricks,1
+935,Data Engineer,6,BSc,9.44,"Kafka,Python,Spark,TypeScript,Git,JavaScript",4,2,Databricks,1
+936,Data Engineer,5,BCA,6.09,"Kafka,AWS,SQL,Spark",2,3,None,1
+937,Data Engineer,5,MCA,6.62,"Kafka,AWS",3,3,Azure,0
+938,Data Engineer,8,MCA,8.51,"Kafka,AWS,Python,HTML,Spark,React",6,0,Databricks,1
+939,Data Engineer,8,MTech,6.04,,6,1,Google Cloud,0
+940,Backend Developer,0,BTech,7.03,"Python,Kafka,SQL,REST API",0,2,Google Cloud,0
+941,ML Engineer,5,BCA,6.37,"Pandas,Django,Spark,JavaScript",6,1,None,0
+942,Data Engineer,7,MTech,7.32,"Kafka,AWS,Python,TypeScript,Django",2,0,AWS,0
+943,Backend Developer,7,BTech,9.58,"Numpy,Linux,Django,JavaScript",5,1,Databricks,0
+944,Data Engineer,3,BCA,6.67,"React,Kafka,SQL,Linux",2,0,None,0
+945,Backend Developer,3,MTech,8.07,"Python,Docker,Django,REST API",3,2,None,1
+946,Data Analyst,6,MTech,7.97,"Python,Excel,HTML",3,0,Azure,0
+947,Backend Developer,2,BSc,7.4,"Docker,REST API,Tableau",6,3,Databricks,0
+948,Backend Developer,8,MCA,7.26,"Docker,REST API,Python,React,Django,C++",0,1,Databricks,1
+949,Frontend Developer,2,BCA,8.67,"HTML,CSS",3,3,Google Cloud,0
+950,Frontend Developer,0,BSc,7.84,"React,TypeScript,JavaScript",5,2,Azure,0
+951,Backend Developer,5,MSc,7.75,"SQL,REST API,Python,Power BI,TypeScript,Django",4,3,None,1
+952,Backend Developer,0,BCA,7.95,Django,5,3,AWS,0
+953,ML Engineer,1,BTech,8.1,"Numpy,Python,TensorFlow,HTML,CSS,Spark,Machine Learning",5,2,AWS,1
+954,Data Engineer,0,BTech,6.96,"Kafka,AWS,SQL,Python,Spark,React",4,2,Google Cloud,1
+955,Data Engineer,2,BCA,7.83,"Kafka,Docker,AWS,SQL,Python,HTML,Spark",0,1,Databricks,1
+956,ML Engineer,8,BSc,8.52,"Numpy,Pandas,Power BI,Python,TensorFlow,CSS,Spark,Machine Learning,Tableau",5,1,Databricks,1
+957,Frontend Developer,5,MCA,8.51,"HTML,CSS,Spark,TypeScript,Tableau,Excel,React,JavaScript",5,3,None,1
+958,Data Engineer,7,BSc,6.54,"Kafka,Docker,AWS,SQL,Pandas,Python,TypeScript",1,3,AWS,1
+959,Frontend Developer,0,MTech,6.97,"HTML,Machine Learning,TypeScript,React,JavaScript",4,2,None,0
+960,Data Engineer,3,BCA,7.6,"AWS,SQL,Python,Spark,TypeScript",0,0,Databricks,1
+961,ML Engineer,5,MCA,8.69,"TensorFlow,Power BI,Machine Learning",2,0,Databricks,0
+962,ML Engineer,2,MTech,6.26,"Numpy,Pandas,Python,TensorFlow,Machine Learning",1,2,None,1
+963,Data Engineer,4,BCA,7.03,"Java,SQL",6,0,AWS,0
+964,Data Analyst,6,MSc,6.01,"Numpy,SQL,Pandas,Python,HTML,Tableau,Excel",5,2,Databricks,1
+965,Frontend Developer,0,MSc,7.21,"HTML,CSS,Spark,TypeScript,React,JavaScript",0,0,None,0
+966,Frontend Developer,8,BSc,7.57,"CSS,Linux",3,2,AWS,0
+967,ML Engineer,1,BCA,7.41,"Python,Docker,AWS",4,0,Google Cloud,0
+968,Frontend Developer,8,MTech,9.28,Python,0,1,Databricks,0
+969,Data Analyst,4,BCA,6.27,Docker,2,3,Azure,0
+970,Data Engineer,1,MCA,8.91,"Python,SQL,Spark",2,0,Azure,0
+971,Frontend Developer,3,MTech,6.14,"Excel,HTML,TypeScript,JavaScript",0,2,None,0
+972,ML Engineer,6,BCA,9.32,,0,1,Azure,0
+973,Backend Developer,3,BTech,8.72,"Docker,SQL,REST API,Python,Django",3,0,None,1
+974,Backend Developer,6,MCA,7.45,"Docker,Django",4,2,AWS,0
+975,ML Engineer,5,MTech,6.32,TensorFlow,1,1,Azure,0
+976,Backend Developer,6,BCA,6.23,"Python,SQL,Linux,Power BI",4,1,Google Cloud,0
+977,Data Analyst,0,BTech,8.74,Excel,0,2,None,0
+978,ML Engineer,3,MTech,7.25,Numpy,0,1,Google Cloud,0
+979,Backend Developer,3,MTech,7.75,"React,Github,Docker,Linux",3,1,Azure,0
+980,Backend Developer,3,BCA,9.31,"Docker,SQL,REST API,Python,TensorFlow,Java,Linux,Django",6,0,Databricks,1
+981,ML Engineer,0,BSc,9.54,"Github,Python,TensorFlow,CSS,Machine Learning,Linux",1,3,None,0
+982,Data Engineer,8,MSc,7.82,"Python,Kafka,AWS,CSS",5,1,Databricks,1
+983,Data Engineer,0,BCA,9.75,"Kafka,AWS,Python,TensorFlow,Excel",5,3,Databricks,0
+984,Data Analyst,7,MCA,9.55,"Power BI,Python,Spark,Tableau,JavaScript",1,1,None,0
+985,Backend Developer,2,MSc,8.79,"Spark,REST API",4,2,Google Cloud,0
+986,Data Analyst,7,MTech,7.66,,5,1,AWS,0
+987,ML Engineer,7,BSc,9.14,"TensorFlow,Pandas",2,1,Databricks,0
+988,ML Engineer,1,MSc,6.15,"Numpy,Docker,Pandas,Python,TensorFlow,HTML,Machine Learning",1,2,Google Cloud,1
+989,Data Analyst,8,BTech,8.15,"AWS,Power BI",3,0,Databricks,0
+990,ML Engineer,5,BTech,6.34,"TensorFlow,React",3,3,Azure,0
+991,Data Engineer,8,BCA,9.67,"Kafka,Docker,AWS,SQL,Github,Spark,Excel",4,0,AWS,1
+992,Backend Developer,2,BTech,8.7,"Python,SQL,REST API",5,1,Google Cloud,1
+993,Data Analyst,1,BTech,7.62,"Python,Excel,SQL,Tableau",5,2,Azure,1
+994,Frontend Developer,3,BCA,9.15,"TensorFlow,HTML,TypeScript,React,Django",5,3,Azure,1
+995,Frontend Developer,5,BSc,6.03,"CSS,JavaScript",5,3,Databricks,0
+996,Frontend Developer,2,MCA,8.54,"Docker,AWS,CSS,TypeScript,Linux",1,0,None,0
+997,ML Engineer,3,MCA,7.96,"Numpy,Kafka,AWS,Python,TensorFlow,Machine Learning,TypeScript",2,3,None,1
+998,ML Engineer,1,MCA,7.9,"Numpy,Pandas,Python,CSS,Git,React",4,2,Azure,0
+999,Data Analyst,2,MSc,9.57,"Github,SQL,Power BI,TensorFlow,Git,Excel",2,2,Databricks,0
+1000,ML Engineer,8,MSc,6.52,"Numpy,Pandas,Python,TensorFlow,Machine Learning,Git,JavaScript",4,3,None,1
