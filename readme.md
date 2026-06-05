@@ -137,11 +137,11 @@ resume-screening-pyspark/
 </br>
 ### Logistic Regression Results
 
-![Logistic Regression](screenshots/lr.png)
+![Logistic Regression](SS/lr.png)
 
 ### Random Forest Results
 
-![Random Forest](screenshots/rf.png)
+![Random Forest](SS/rf.png)
 ## Author
 
 Dipanjan Hazra
